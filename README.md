@@ -1,3 +1,9 @@
+# Visits
+
+I visited Estonia - my mother, father, brothers, sisters etc. Over 13 years.
+
+Everybody had some children; my sisters daughter is now the love of my life - ISFP, where I was INTP and now rather ESFJ, she is the most sensory person - she said her life is around learning in school, where school is reality - everybody in her family had reality inside, and school against it, more or less. I tried to understand her inner world, asking a lot - a good Viking, like usual, did not tell me a word - finally told, "I think when I paint. I think what I paint". Making "when" and "what" very sharp to show its the precise logic. This kind of sensory - our most sensories definitely liked to express their inner worlds even when not asked; I think that one will be member of our family who does it all right - the houses, cars, childs, all the real life. I watched her playing with her brother, and I love this one too: I told his father, who used to be my friend before my sisters, that their love was the real love because "the end justified the means", or in estonian the benedictine doctrine sounds rather "goal justifies the method", and while all the loves ive seen are mostly broken, some give fruits and others dont - so I told for me as a brother, it was a very good love.
+
 # Introduction
 
 I am currently at Estonia, at my homeland, over some 13 years, meeting my family and thus no updates in this week period.
