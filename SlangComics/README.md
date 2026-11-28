@@ -2,143 +2,146 @@ Art commentary by [CoPilot](https://copilot.microsoft.com/); images by [AIFreeFo
 
 # The Unspoken Word
 
-> Every soul translates differently.
+Every soul translates differently.
 
 This folder contains multiple visual interpretations of the same conceptual comic experiment.
 
 The project began with a simple question:
 
-> What happens when different people encounter the same symbol, but interpret it through completely different life experiences?
+What happens when different people encounter the same symbol, but interpret it through completely different life experiences?
 
 The symbol used throughout the project is:
 
-```text
-?*!+
-```
+    ?*!+
 
-Its meaning is intentional*y hidden.
+Its meaning is intentionally hidden.
 
-Instead of revealing th* definition immediately, the artwo*ks explore the process by which me*ning emerges in the observer.
+Instead of revealing the definition immediately, the artworks explore the process by which meaning emerges in the observer.
 
----*
-## Core Idea
+---
 
-The concept began a* a contrast between two archetypal*interpretations.
+# Core Idea
 
-One observer ass*ciates the unknown symbol with:
+The concept began as a contrast between two archetypal interpretations.
 
--*danger
+One observer associates the unknown symbol with:
+
+- danger
 - corruption
 - addiction
-- *xploitation
+- exploitation
 - loss
 
-Another observ*r associates the same symbol with:*
+Another observer associates the same symbol with:
+
 - loyalty
 - family
 - devotion
-- b*auty
+- beauty
 - belonging
 
-Neither observer*reacts directly to the symbol.
+Neither observer reacts directly to the symbol.
 
-Bo*h react to memories attached to it*
+Both react to memories attached to it.
 
-The story gradually evolves from*a discussion about cultures, insti*utions, and historical experiences*into a broader philosophical quest*on:
+The story gradually evolves from a discussion about cultures, institutions, and historical experiences into a broader philosophical question:
 
-> Do words possess meaning on*their own?
->
-> Or does every mind *ebuild meaning from personal memor*?
+Do words possess meaning on their own?
 
----
-
-## Gallery Contents
-
-### S*angComics_ChatGPT_uncensored.png
-
-* highly symbolic poster-like inter*retation.
-
-Strong emphasis on civi*ization-level contrast, mythologic*l imagery, religious symbolism, fa*ily, history, accusation, devotion* and collective memory.
-
-The hidde* word is positioned at the center *f conflicting narratives.
+Or does every mind rebuild meaning from personal memory?
 
 ---
 
-##* SlangComics_AIFreeForever_uncenso*ed.png
+# Gallery Contents
 
-A comic-oriented interpret*tion.
+## SlangComics_ChatGPT_uncensored.png
 
-The symbol is explicitly sh*wn being received by two different*archetypes, each projecting dramat*cally different associations onto *t.
+A highly symbolic poster-like interpretation.
 
-This version focuses on percep*ion itself.
+Strong emphasis on civilization-level contrast, mythological imagery, religious symbolism, family, history, accusation, devotion, and collective memory.
 
----
+The hidden word is positioned at the center of conflicting narratives.
 
-### SlangComics_*IFF_censoredCoPilot.png
+## SlangComics_AIFreeForever_uncensored.png
 
-An interp*etation generated from the later m*nuscript.
+A comic-oriented interpretation.
 
-The story is transforme* into a philosophical parable.
+The symbol is explicitly shown being received by two different archetypes, each projecting dramatically different associations onto it.
 
-Th* "Judge" and the "Wanderer" become*symbolic roles rather than represe*tatives of specific cultures or re*igions.
+This version focuses on perception itself.
 
-The focus shifts from his*orical disagreement to differences*in human perception.
+## SlangComics_AIFF_censoredCoPilot.png
 
----
+An interpretation generated from the later manuscript.
 
-### Sla*gComics_Gemini_censoredCoPilot.jpg*
-A simplified graphic novel interp*etation.
+The story is transformed into a philosophical parable.
 
-Emphasizes visual storyt*lling, symbolic contrast, and the *rogression from unknown symbol tow*rd understanding.
+The Judge and the Wanderer become symbolic roles rather than representatives of specific cultures or religions.
 
-The philosophic*l structure becomes more explicit *han the cultural one.
+The focus shifts from historical disagreement to differences in human perception.
 
----
+## SlangComics_Gemini_censoredCoPilot.jpg
 
-### Sl*ngComics_ChatGPT_censoredCoPilot.p*g
+A simplified graphic novel interpretation.
 
-A highly polished narrative ada*tation of the manuscript.
+Emphasizes visual storytelling, symbolic contrast, and the progression from unknown symbol toward understanding.
 
-This ve*sion follows the chapter structure*closely:
+The philosophical structure becomes more explicit than the cultural one.
+
+## SlangComics_ChatGPT_censoredCoPilot.png
+
+A highly polished narrative adaptation of the manuscript.
+
+This version follows the chapter structure closely:
 
 1. The Messenger
-2. The *udge
+2. The Judge
 3. The Wanderer
-4. The Divide* Word
+4. The Divided Word
 5. The Worlds Collide
-6. The*First Crack
+6. The First Crack
 7. The Mirror
-8. The S*ards
+8. The Shards
 9. The Revelation
-10. The Fin*l Word
+10. The Final Word
 
-The result is closer to a *ythological graphic novel than a s*tire or commentary.
-
----
-
-## Obser*ations
-
-An unexpected outcome of t*is experiment was that multiple in*ependent AI systems gradually conv*rged on a similar philosophical in*erpretation.
-
-The original concept*began as a contrast between differ*nt traditions and experiences.
-
-Ho*ever, many later generations evolv*d toward a deeper abstraction:
-
-``*text
-Unknown Symbol
-        ↓
-Inte*pretation
-        ↓
-Memory
-       *↓
-Meaning
-```
-
-The story increasin*ly became less about specific grou*s and more about the universal pro*ess through which symbols acquire *ignificance.
+The result is closer to a mythological graphic novel than a satire or commentary.
 
 ---
 
-## Personal Reflection
+# Note on Generated Text
+
+Several images contain distorted, partially legible, or malformed text.
+
+This was not manually introduced.
+
+The artifacts originate from the image-generation models themselves and are preserved intentionally as part of the experiment.
+
+Because the project explores interpretation, symbolism, translation, language, and meaning, the imperfect typography unexpectedly became another layer of the work: language that is almost understood but never fully resolved.
+
+---
+
+# Observations
+
+An unexpected outcome of this experiment was that multiple independent AI systems gradually converged on a similar philosophical interpretation.
+
+The original concept began as a contrast between different traditions and experiences.
+
+However, many later generations evolved toward a deeper abstraction:
+
+    Unknown Symbol
+            ↓
+    Interpretation
+            ↓
+    Memory
+            ↓
+    Meaning
+
+The story increasingly became less about specific groups and more about the universal process through which symbols acquire significance.
+
+---
+
+# Personal Reflection
 
 Perhaps the most important character in the comic is not the Judge, the Wanderer, the Messenger, or even the hidden word.
 
@@ -146,9 +149,7 @@ It is the reader.
 
 The symbol remains intentionally strange:
 
-```text
-?*!+
-```
+    ?*!+
 
 The moment a viewer attempts to decode it, the viewer begins supplying personal associations.
 
@@ -156,22 +157,20 @@ At that point the comic stops describing the characters and starts describing th
 
 The central question is therefore left unresolved:
 
-> Did the symbol create the interpretation?
->
-> Or did the interpretation create the symbol?
+Did the symbol create the interpretation?
+
+Or did the interpretation create the symbol?
 
 ---
 
-## Closing Thought
+# Closing Thought
 
 The project does not attempt to define a final meaning.
 
 Instead, it explores how meaning emerges, fractures, transforms, and reassembles itself inside different minds.
 
-The symbol remains.
+The symbol remains:
 
-```text
-?*!+
-```
+    ?*!+
 
 The interpretation belongs to the observer.
