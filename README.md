@@ -1,45 +1,96 @@
 # Heavens: Valhalla and Paradise
 
+*Two visions of heaven, two paths through life, and one world connecting them.*
+
+A visual journey through Norse mythology, celestial paradise, human nature and the cycles of existence. Different AI artists interpret the same symbolic world, exploring creation and destruction, memory and renewal, discipline and freedom.
+
 ![Valla Title and Cover](Valla/VallaCover.png)
 
-<br>
+---
 
 # By AIFreeForever
 
+### The Two Paths
+
 ![Valla by AIFreeForever](Valla/VallaAIFreeForever.png)
 
-<br>
+Love and creation meet loss and destruction. Two visions of human destiny emerge from the same world.
 
-# By Copilot
+---
+
+# By CoPilot
+
+### Book I — Heavens
 
 ![Valla by CoPilot 1](Valla/VallaCoPilot1.png)
 
+Two worlds take shape from different roots. What we inherit influences what we become.
+
+### Book II — The Choices We Carry
+
 ![Valla by CoPilot 2](Valla/VallaCoPilot2.png)
+
+Generations grow beneath the same tree, learning different lessons from the worlds they inherit.
+
+### Book III — The Return
 
 ![Valla by CoPilot 3 Ending](Valla/VallaCoPilot3ending.png)
 
-<br>
+Renewal and collapse, remembrance and oblivion. Every ending carries the possibility of another beginning.
+
+---
 
 # By Gemini
 
+### Book I — The Mythological Map
+
 ![Valla by Gemini 1](Valla/VallaGemini1.jpg)
+
+A journey through contrasting territories, where mythology becomes geography and human choices shape the landscape.
+
+### Book II — The Two Archetypes
 
 ![Valla by Gemini 2](Valla/VallaGemini2.jpg)
 
+Discipline meets freedom, tradition meets nature. Two human archetypes seek their place beneath the same sky.
+
+### Book III — Yggdrasil: The Cosmic Return
+
 ![Valla by Gemini 3 Ending](Valla/VallaGemini3ending.jpg)
 
-<br>
+Roots, branches and generations unite in a greater cycle. All is found, no thing lost.
 
-# By ChatGPT's task (AIFreeForever and Gemini)
+---
+
+# By ChatGPT's Task
+
+### AI Free Forever — The Two Cultures
 
 ![Valla by ChatGPT Task by AIFreeForever](Valla/VallaAIFFOnChatGPTsTask.png)
 
-<br>
+A philosophical interpretation of creation, destruction and the values that shape civilizations.
+
+### Gemini — The Structure of Human Choices
 
 ![Valla by ChatGPT Task by Gemini](Valla/VallaGeminiOnChatGPTsTask.jpg)
 
-<br>
+A symbolic map of human values, connecting individual choices with collective destinies.
 
+---
+
+# Ending by ChatGPT
+
+### The Journey Continues
+
+![Valla Ending by ChatGPT](Valla/VallaEndingChatGPT1.png)
+
+The heavens converge beneath the cosmic tree. The exhibition ends, but the journey remains open.
+
+---
+
+*Different paths. Different interpretations. One world.*
+
+**What you celebrate is what you cultivate. What you destroy is what you lose.**
 # Ending by ChatGPT
 
 ![Valla Ending by ChatGPT](Valla/VallaEndingChatGPT1.png)
