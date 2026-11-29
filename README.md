@@ -1,3 +1,51 @@
+# Heavens: Valhalla and Paradise
+
+![Valla Title and Cover](Valla/VallaCover.png)
+
+<br>
+
+# By AIFreeForever
+
+![Valla by AIFreeForever](Valla/VallaAIFreeForever.png)
+
+<br>
+
+# By Copilot
+
+![Valla by CoPilot 1](Valla/VallaCoPilot1.png)
+
+![Valla by CoPilot 2](Valla/VallaCoPilot2.png)
+
+![Valla by CoPilot 3 Ending](Valla/VallaCoPilot3ending.png)
+
+<br>
+
+# By Gemini
+
+![Valla by Gemini 1](Valla/VallaGemini1.jpg)
+
+![Valla by Gemini 2](Valla/VallaGemini2.jpg)
+
+![Valla by Gemini 3 Ending](Valla/VallaGemini3ending.jpg)
+
+<br>
+
+# By ChatGPT's task (AIFreeForever and Gemini)
+
+![Valla by ChatGPT Task by AIFreeForever](Valla/VallaAIFFOnChatGPTsTask.png)
+
+<br>
+
+![Valla by ChatGPT Task by Gemini](Valla/VallaGeminiOnChatGPTsTask.jpg)
+
+<br>
+
+# Ending by ChatGPT
+
+![Valla Ending by ChatGPT](Valla/VallaEndingChatGPT1.png)
+
+<br>
+
 # Computers
 
 I also did not have a computer for little while, so the actual coding might be easier right now - I am used to code critical parts at home, because they need kind of deepening harder to get otherwise. The main priority is calculator OS - I am currently trying to set up some local vibe coding to generate the fastest possible quality coding experience - UI by AI and each critical part by me; critical means it does not have any training for the precise Laegna Math, so it's where the intelligence is wobbling.
