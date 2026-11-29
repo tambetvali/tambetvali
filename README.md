@@ -8,7 +8,8 @@ I tried this task for [lovable](https://lovable.dev/), and it's mod for [bolt](h
 
 Here are the generations based on the task and it's documentation in LaeGOS repo and perhaps some more:
 - [Lovable Proto App](https://laegna-octave-cosmos.lovable.app) - only two pages now (11/29/2026) because tomorrow there are new credits to finish up.
-- [Bolt.new Proto App]() - well it also waits for next month tokens, the first day then
+- [Bolt.new Proto App](https://3u3jh0j5e37l0z14zwciypxxa.bolt.host/) - well it also waits for next month tokens, the first day then
+  - it also appears at that link when it's ready so I made it "automagically here" / TODO: to remove this later.
 - I am also doing something with combination of local coding and OpenCode with Ollama - install OpenCode and Ollama.
   - Perhaps I use node.js later to connect server and client side, with vaguely the js code CoPilot made, in DataCore folder which should support Laegna Numbers in JS and I asked to test it against real database in some steps, but should check this with GitHub CoPilot which is more context-sensitive to check the code and run automated tests against same number types in number database, locally the in-repo interesting parts are available in DataExamples.
 
