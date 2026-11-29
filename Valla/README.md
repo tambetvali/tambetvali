@@ -1,0 +1,1 @@
+When I was in mountains with one group, a girl could not understand why I ignore her pressureful talk and yelled "Valla", I yelled like a rhyming echo, "Val-halla" so that it sounded like exchanging codes. Because the agressive "Valla" in Spanish just made such perfect situation up.
