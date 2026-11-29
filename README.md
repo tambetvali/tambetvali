@@ -91,9 +91,6 @@ The heavens converge beneath the cosmic tree. The exhibition ends, but the journ
 *Different paths. Different interpretations. One world.*
 
 **What you celebrate is what you cultivate. What you destroy is what you lose.**
-# Ending by ChatGPT
-
-![Valla Ending by ChatGPT](Valla/VallaEndingChatGPT1.png)
 
 <br>
 
