@@ -1,5 +1,7 @@
 # Computers
 
+![LaGOS](Gfx/LaGOS-f.jpg)
+
 I also did not have a computer for little while, so the actual coding might be easier right now - I am used to code critical parts at home, because they need kind of deepening harder to get otherwise. The main priority is calculator OS - I am currently trying to set up some local vibe coding to generate the fastest possible quality coding experience - UI by AI and each critical part by me; critical means it does not have any training for the precise Laegna Math, so it's where the intelligence is wobbling.
 
 I tried this task for [lovable](https://lovable.dev/), and it's mod for [bolt](https://bolt.new/):
