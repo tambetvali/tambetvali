@@ -1,3 +1,17 @@
+# Computers
+
+I also did not have a computer for little while, so the actual coding might be easier right now - I am used to code critical parts at home, because they need kind of deepening harder to get otherwise. The main priority is calculator OS - I am currently trying to set up some local vibe coding to generate the fastest possible quality coding experience - UI by AI and each critical part by me; critical means it does not have any training for the precise Laegna Math, so it's where the intelligence is wobbling.
+
+I tried this task for [lovable](https://lovable.dev/), and it's mod for [bolt](https://bolt.new/):
+
+> https://github.com/tambetvali/LaeGOS-Alpha - based on code, examples and prototypes, using node.js and the same or other js window api; read the docs as well. Nearby and similarly named repos are related. Make sure to make it easy to open this in lovable, clone or see the code, also shortly explain what the free or paid versions would allow to do and how can one obtain the code; explain how to do this generally for Lovable sites. This your self-intro or ad is separate page, designed modestly and solely for informative purpose to make my projects more open source. As the rest, try to implement calculus, octaves and second-order octaves, math and I Ching including I Ching six lines based base-6 which marks each from bottom to up; also I Ching based base-8 and base-16 for hexa and trigrams. Also physics, from quantum to relativity, as decimal representation of I Ching levels as 64 explained etc. Make nice, visual, complete ecosystem of Laegna Calculus, all around single accelerated number (value in power of mantissa times unit in power of same mantissa; alternatively the value associated with length of function to it, which decides whether its linear, exponent, logarithm, which are mantissas 1.0, 2.0, 0.5 respectively or for example if 2.0 is given, 1.0 projective makes it 2 steps, or 0.5 projective makes it 4 steps, where octave numbers of steps are central, and 2D higher-order octave from my theory). Use decoder.py and extensions.py, their explanations and produced jsons, as well as translations to javascript - reach same number power. LaeLane can be used for log lin exp linearization example, where each function is comparable, altough value, unit and mantissa can play a lot, especially in it's modified base-4 and other systems, which must be unit-tested against databases downloaded from my repos in original jsons, against the new generated ones.
+
+Here are the generations based on the task and it's documentation in LaeGOS repo and perhaps some more:
+- [Lovable Proto App](https://laegna-octave-cosmos.lovable.app)
+- [Bolt.new Proto App](https://3u3jh0j5e37l0z14zwciypxxa.bolt.host/)
+- I am also doing something with combination of local coding and OpenCode with Ollama - install OpenCode and Ollama.
+  - Perhaps I use node.js later to connect server and client side, with vaguely the js code CoPilot made, in DataCore folder which should support Laegna Numbers in JS and I asked to test it against real database in some steps, but should check this with GitHub CoPilot which is more context-sensitive to check the code and run automated tests against same number types in number database, locally the in-repo interesting parts are available in DataExamples.
+
 # Heavens: Valhalla and Paradise
 
 *Two visions of heaven, two paths through life, and one world connecting them.*
@@ -93,21 +107,6 @@ The heavens converge beneath the cosmic tree. The exhibition ends, but the journ
 **What you celebrate is what you cultivate. What you destroy is what you lose.**
 
 <br>
-
-# Computers
-
-I also did not have a computer for little while, so the actual coding might be easier right now - I am used to code critical parts at home, because they need kind of deepening harder to get otherwise. The main priority is calculator OS - I am currently trying to set up some local vibe coding to generate the fastest possible quality coding experience - UI by AI and each critical part by me; critical means it does not have any training for the precise Laegna Math, so it's where the intelligence is wobbling.
-
-I tried this task for [lovable](https://lovable.dev/), and it's mod for [bolt](https://bolt.new/):
-
-> https://github.com/tambetvali/LaeGOS-Alpha - based on code, examples and prototypes, using node.js and the same or other js window api; read the docs as well. Nearby and similarly named repos are related. Make sure to make it easy to open this in lovable, clone or see the code, also shortly explain what the free or paid versions would allow to do and how can one obtain the code; explain how to do this generally for Lovable sites. This your self-intro or ad is separate page, designed modestly and solely for informative purpose to make my projects more open source. As the rest, try to implement calculus, octaves and second-order octaves, math and I Ching including I Ching six lines based base-6 which marks each from bottom to up; also I Ching based base-8 and base-16 for hexa and trigrams. Also physics, from quantum to relativity, as decimal representation of I Ching levels as 64 explained etc. Make nice, visual, complete ecosystem of Laegna Calculus, all around single accelerated number (value in power of mantissa times unit in power of same mantissa; alternatively the value associated with length of function to it, which decides whether its linear, exponent, logarithm, which are mantissas 1.0, 2.0, 0.5 respectively or for example if 2.0 is given, 1.0 projective makes it 2 steps, or 0.5 projective makes it 4 steps, where octave numbers of steps are central, and 2D higher-order octave from my theory). Use decoder.py and extensions.py, their explanations and produced jsons, as well as translations to javascript - reach same number power. LaeLane can be used for log lin exp linearization example, where each function is comparable, altough value, unit and mantissa can play a lot, especially in it's modified base-4 and other systems, which must be unit-tested against databases downloaded from my repos in original jsons, against the new generated ones.
-
-Here are the generations based on the task and it's documentation in LaeGOS repo and perhaps some more:
-- [Lovable Proto App](https://laegna-octave-cosmos.lovable.app) - only two pages now (11/29/2026) because tomorrow there are new credits to finish up.
-- [Bolt.new Proto App](https://3u3jh0j5e37l0z14zwciypxxa.bolt.host/) - well it also waits for next month tokens, the first day then
-  - it also appears at that link when it's ready so I made it "automagically here" / TODO: to remove this later.
-- I am also doing something with combination of local coding and OpenCode with Ollama - install OpenCode and Ollama.
-  - Perhaps I use node.js later to connect server and client side, with vaguely the js code CoPilot made, in DataCore folder which should support Laegna Numbers in JS and I asked to test it against real database in some steps, but should check this with GitHub CoPilot which is more context-sensitive to check the code and run automated tests against same number types in number database, locally the in-repo interesting parts are available in DataExamples.
 
 # SlangComics Gallery
 
