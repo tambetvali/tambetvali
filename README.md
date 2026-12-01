@@ -1,3 +1,11 @@
+# Myers-Briggs ideas
+
+I opened GitHub account when my authentication service was kind of down for two days - I thought I won't want to connect this to my Laegna-SpiReason effort so much, for people to randomly download them here among other repos, the Laegna effort itself.
+
+[Myers-Briggs Update](https://gitlab.com/tambetvali/myersbriggsupdate) - this is where I propose that because after middle of life, personality type can change, I cannot use original myers-briggs "INTP" form of encoding, when I am rather in ESFJ stage - but original socionics does not cover this trivially, but confuses. Jungian work on personality types is along the materials, as well as ChatGPT book to connect it all to history and science.
+
+This, because a simple encoding should hold to the end of the life.
+
 # Truth tellers paradox
 
 ![Truth Teller's Paradox](Articles/TruthTellers.png)
