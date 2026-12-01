@@ -1,6 +1,6 @@
 # Truth tellers paradox
 
-![Truth Teller's Paradox](Articles/TruthTellers.jpg)
+![Truth Teller's Paradox](Articles/TruthTellers.png)
 
 Laegna is meant to be free of paradoxes of Turing and Russell, which disprove binary logic of true and false - in Laegna, "true and false" as a value Universe are generally false, while Laegna's 4-based tables do not always collapse to simple tables, but more possibilities appear (such as being wrong, being changed, trying to find better solution, combining more altough some solution exists, comparing solutions - not as programs, algorithms or ways the spirit handles it - Turing said human spirit is able to solve Halting Paradox magically in useful cases, however he saw this solvable).
 
