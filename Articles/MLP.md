@@ -6,6 +6,10 @@ Question to CoPilot:
 
 # MLP: Metalogical Paradox
 
+![MLP](MLP.png)
+
+<br>
+
 ## Introduction
 
 Classical truth tables answer a specific question:
