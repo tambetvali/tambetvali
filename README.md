@@ -28,6 +28,17 @@ Read further: [TTP](Articles/TTP.md) by [CoPilot](https://copilot.microsoft.com/
 
 ---
 
+Binary logic does not have:
+- What metalogic of Aristotle did have.
+- This is: what is implied by what.
+- Logic of aristotle has implication, i.e. A => B not B => A in many cases, when A and B are always true.
+  - Truth value closed table can *not* conclude that altough A and B, A => B not B => A.
+    - I have thought there might be some complex solutions but it's trivially like a paradox.
+
+Metalogic, metaphysics and logic of Aristotle each have non-closed implications trivially, where reasoning space can have multiple possible solutions to same binary tables. In many situations, this is critically relevant, even if truth-teller paradox just closes random consistent solution.
+
+---
+
 Notice that paradoxes are not solved directly and finally, but the reasons they are there persists.
 - Turing paradox can be solved locally for programs which have finite number of states.
   - This is roughly compatible with replacing goto with while, functions, etc.
