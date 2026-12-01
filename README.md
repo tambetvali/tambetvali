@@ -1,5 +1,7 @@
 # Truth tellers paradox
 
+![Truth Teller's Paradox](Articles/TruthTellers.jpg)
+
 Laegna is meant to be free of paradoxes of Turing and Russell, which disprove binary logic of true and false - in Laegna, "true and false" as a value Universe are generally false, while Laegna's 4-based tables do not always collapse to simple tables, but more possibilities appear (such as being wrong, being changed, trying to find better solution, combining more altough some solution exists, comparing solutions - not as programs, algorithms or ways the spirit handles it - Turing said human spirit is able to solve Halting Paradox magically in useful cases, however he saw this solvable).
 
 Lightwave inference does not include these paradoxes, and Laegna is based on similar principles and directly usable as Lightwave inference emulation (whether it's a number or fact).
@@ -36,6 +38,8 @@ Binary logic does not have:
     - I have thought there might be some complex solutions but it's trivially like a paradox.
 
 Metalogic, metaphysics and logic of Aristotle each have non-closed implications trivially, where reasoning space can have multiple possible solutions to same binary tables. In many situations, this is critically relevant, even if truth-teller paradox just closes random consistent solution.
+
+Read further: [GBBT](https://github.com/tambetvali/tambetvali/blob/main/Articles/GBBT.md).
 
 ---
 
