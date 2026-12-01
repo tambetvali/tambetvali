@@ -1,3 +1,29 @@
+# Truth tellers paradox
+
+Laegna is meant to be free of paradoxes of Turing and Russell, which disprove binary logic of true and false - in Laegna, "true and false" as a value Universe are generally false, while Laegna's 4-based tables do not always collapse to simple tables, but more possibilities appear (such as being wrong, being changed, trying to find better solution, combining more altough some solution exists, comparing solutions - not as programs, algorithms or ways the spirit handles it - Turing said human spirit is able to solve Halting Paradox magically in useful cases, however he saw this solvable).
+
+Lightwave inference does not include these paradoxes, and Laegna is based on similar principles and directly usable as Lightwave inference emulation (whether it's a number or fact).
+
+Liar's paradox: "I lie right now".
+
+Truth-teller's paradox: "Right now, I speak truth."
+
+Notice spiritual people were accused of having self-fullfilling prophecies, which is not intentional are related to truth-teller's paradox.
+- This criticism was provided without solutions by people, who fall into this paradox more and more *as they trust binary tables*.
+
+Binary tables have some elitary logic to avoid it, they say, if not partial turing solutions in a few asymmetric and chaotic operators:
+- In my analysis, normal first-order binary tables do not solve any of these paradoxes:
+  - Truth-teller paradox - posetive value-temporal update.
+  - Liar's paradox - negotive value-temporal update.
+  - Turing's paradox (halting) - algorithmic process-temporal update.
+  - Berber's paradox - value-space update.
+  - Notice - the same type of paradox *of operation time* appears in various forms.
+
+Laegna 4-based Logecs, negotion, negation, position and posetion:
+- Has these paradoxes hard to find or prove what they are, however you use it, because every part is free of them but there is no one solution to pinpoint.
+- Has inherit notion of change - like physical machine, it's optimizing, discovering, understanding it's limitations in Dukkha of this Valhalla;
+  - rather than naïve idealistically, like complex of true and false (good and bad as the spirit aspect has been criticized - Nietzhce, Valhalla, Dukkha, daoist Yinyang etc. are critics of the binary thinking and it's idealistic result, while alchemicists were violently killed by people for such disposition that they "won't live until they do it", while they were mostly using mere binary metalogic such as christianity - resulting "good and bad" in stable, eternal, unchanging state which does not comply with self-referentiality in each paradox: self-referentiality means the variable can be considered having other value, or being in other place, still yielding the same identity or aspects of it).
+
 # Computers
 
 ![LaGOS](Gfx/LaGOS-f.jpg)
