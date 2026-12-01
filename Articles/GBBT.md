@@ -1,3 +1,9 @@
+![GBBT](GBBT.png)
+
+<br>
+
+---
+
 # Good, bad and binary thinking (of True and False)
 
 This is interesting thinking:
