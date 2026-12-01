@@ -24,6 +24,8 @@ Laegna 4-based Logecs, negotion, negation, position and posetion:
 - Has inherit notion of change - like physical machine, it's optimizing, discovering, understanding it's limitations in Dukkha of this Valhalla;
   - rather than naïve idealistically, like complex of true and false (good and bad as the spirit aspect has been criticized - Nietzhce, Valhalla, Dukkha, daoist Yinyang etc. are critics of the binary thinking and it's idealistic result, while alchemicists were violently killed by people for such disposition that they "won't live until they do it", while they were mostly using mere binary metalogic such as christianity - resulting "good and bad" in stable, eternal, unchanging state which does not comply with self-referentiality in each paradox: self-referentiality means the variable can be considered having other value, or being in other place, still yielding the same identity or aspects of it).
 
+Read further: [TTP](Articles/TTP.md) by [CoPilot](https://copilot.microsoft.com/).
+
 ---
 
 Notice that paradoxes are not solved directly and finally, but the reasons they are there persists.
