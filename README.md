@@ -24,6 +24,29 @@ Laegna 4-based Logecs, negotion, negation, position and posetion:
 - Has inherit notion of change - like physical machine, it's optimizing, discovering, understanding it's limitations in Dukkha of this Valhalla;
   - rather than naïve idealistically, like complex of true and false (good and bad as the spirit aspect has been criticized - Nietzhce, Valhalla, Dukkha, daoist Yinyang etc. are critics of the binary thinking and it's idealistic result, while alchemicists were violently killed by people for such disposition that they "won't live until they do it", while they were mostly using mere binary metalogic such as christianity - resulting "good and bad" in stable, eternal, unchanging state which does not comply with self-referentiality in each paradox: self-referentiality means the variable can be considered having other value, or being in other place, still yielding the same identity or aspects of it).
 
+---
+
+Notice that paradoxes are not solved directly and finally, but the reasons they are there persists.
+- Turing paradox can be solved locally for programs which have finite number of states.
+  - This is roughly compatible with replacing goto with while, functions, etc.
+  - This is solvable closed loop.
+- If variables are not open, the code is guaranteed to reach to same line or code or execution point with same values - at that moment turing paradox is detected;
+  - otherwise it will halt.
+  - so you run it once in debugger to find the paradox.
+
+This leaves you with global paradox - the previous step solves T / OA or local aspect; global aspect or R / IE in our language gets solved this way:
+- After it has detected it has no paradox, it has one more chance to fabricate it - now, the detector must *let all program including the detector itself* through the paradox, altough "detector itself" could be black box function.
+  - Now, it's quite trivial to make sure: if the program does not halt by the solution provided by solver which already detects the first-order paradox, the second-order global paradox will be detected by OS or container, which can decide the program *won't* halt, because the solution about whether it halts, makes incompatible decision.
+
+After this:
+- Halting paradox is not universally solved.
+- The progress of finding and proving local solutions is turning spaces into closed space;
+  - the advanced math can be found for many cases.
+
+As we made sure with CoPilot, these solutions do not remove the paradox states and logic proven by Turing or in other cases, Russell - but it does allow similar kind of development of actual, practical field of guaranteed program flow, and better avoidance of programs for which it cannot be proven.
+
+In Berber's paradox, two inputs could be replaced by one, and in Liar's paradox, it's visible that same variable is referred twice. In each case, Laegna Logecs goes to metastate and analyses all this process, being aware that variables can change or be wrong inside the "mathematical time", one which passes with operators, instead of being $t$.
+
 # Computers
 
 ![LaGOS](Gfx/LaGOS-f.jpg)
