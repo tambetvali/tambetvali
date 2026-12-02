@@ -1,3 +1,6 @@
+![Mandala](../Gfx/Mandala.png)
+
+<br>
 
 # The Fractal Hologram of Mind
 ## Axioms of Ethics, Evolution, Language, Nature and the Informational Cosmos
