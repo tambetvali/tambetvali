@@ -274,15 +274,13 @@ It rejects an insufficient formulation while retaining the historical informatio
 We can represent this schematically:
 
 $$
-V_{n+1}=\operatorname{Improve}(V_n)
+V_{n+1} = \mathrm{Improve}(V_n)
 $$
 
 With:
 
 $$
-\operatorname{Failures}(V_n)
-\rightarrow
-\operatorname{Constraints}(V_{n+1})
+\mathrm{Failures}(V_n) \rightarrow \mathrm{Constraints}(V_{n+1})
 $$
 
 The old value is no longer the governing value, but it becomes an axial reference.
@@ -878,11 +876,7 @@ Examples include:
 In this symbolic model:
 
 $$
-\text{Raw action}
-+
-\text{Receptive regulation}
-=
-\text{Adaptive action}
+\text{Raw action} + \text{Receptive regulation} = \text{Adaptive action}
 $$
 
 ## 7.5 The three expressions together
@@ -987,15 +981,7 @@ The ideal is not the elimination of thought.
 It is the integration of perception, instinct, reasoning and action.
 
 $$
-\boxed{
-\text{Awareness}
-+
-\text{Instinct}
-+
-\text{Reason}
-=
-\text{Integrated intelligence}
-}
+\boxed{ \text{Awareness} + \text{Instinct} + \text{Reason} = \text{Integrated intelligence} }
 $$
 
 This is a more complete interpretation of the relationship between Dao, mind and animal nature.
