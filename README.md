@@ -1,3 +1,110 @@
+# Patent Pending
+
+Let's look at Axiomatic of Christ:
+- Game theoretic: play repeated game of playing good or bad yourself, while others play good or bad.
+  - Christ reaches "play good".
+  - In self-referential system, this resolves "play dao".
+- Historic:
+  - Elder God, refer to history of God of Holy Bible, history of Shiva and others, has darkened and effected so many low laws anywhere.
+  - Christ said, for Progress, Civilization, Human Unity is now able to overcome this, criterion now gives higher ethics - treat one another better.
+    - This is not single instance of history, as Progress builds it's best values, in each iteration, on top of where it built it's best values on top of previous iteration and so past.
+      - Follow my oracle logic: this is recursive backwards-reasoning. One can solve this by effective negotion: current value effectively negotes, which means negotion is *at position* because the new value is better and past value becomes axial (R) posetion.
+
+Now follow the history past:
+- Confucius, past age 33, definitely wrote many which were translated to Estonian as "Konfutsius", a book name.
+  - Later, like Tolkien emotionally moved from Hobbit (home) to LoTR (epic), he moved to his real name (Kung Fu)-zi, (Kong Fu)-tze, (Gung Fu)-ze, well something like this. Or Master Gong, Master Kung, etc. in even more direct translation of it's original, home spelling, as much as I can understand this constant change in how Chinese want to sound more and more decent in their language even in far-away latin alphabet under various constraints.
+- Tutankhamun - 8th egiptian varaoh, and 8 is end of rank 3, tried early christian-like religion with one God and what he said, as Christ but with shorter sentence, is overcoming the harder rule of elder Gods by his new religion, and new constituion for Egiptian Empire he can enforce as it's prime monarch. After his death, every single word was removed and old religion of gods, restored completely. Was he a prophet or failure?
+
+Later, Progress, Civilization and Human Empire has continued to evolve and target it's Intergalactic Allies, perhaps in theory and practice of insight and preparation of it's culture, belief, and faith in General Life. It has been thinking up to higher sphered - Angels, Gods, Trinity, and Brahman, the Principle of Trinity. It has been thinking of going to stars, growing into Empires and Civilizations of ranks and ranks, such as Super, Hyper, till Universal as Life has Progressed; overcoming every evil race and becoming friends with every possible combination. It said it's human and over animal - if human is over animal, but mind is not over matter, the human is not over animal, but animal is just real and human - imaginary. This combination holds literal truth in Laegna, to enforce this funny paradox.
+
+We also state the references not to my sources, but to historic first mentions:
+- Kybalion, Alchemy, pantheonic Hermes and more monotheistic Hermesis; they said "as above, so below". I achieved concrete understanding in math, but this is the actual first mention which became known, and I can swear was usable for every single generation because *in books of History of Empire of Rome, Catholic Benedictine which stated goal sacrifices the mean or the method, also banning alchemistry, repeated this sentence before and after the food - and the sentence originally, was axiomatic alchemy of Hermesis*.
+- Laegna Z, X, Y sphere scoping is similar to other aspects of Kybalion.
+  - Definition of God directly comes from Kybalion and is not my invention, is given as one alternative spelling or definition in Laegna. This is the other way round: source, not reference, reading suggestion, theory, proofs, classic syntax or sugar; anyway, it's once again the first mention of concept I trivialized, simplified, and gave as measure one can encode or study spiritually.
+
+Here, for example:
+- Confucius was separate source, his collected works from mostly youth were similar to Christ, but classic work he worked on is more like Men in Black in Chinese sense, as He was The Teacher back then, known as Master Kong or Master Gung, and "Gong" associated with instrument used to call monks to mostly eat, but to every other common participiation and it sounds far in semi-countryside; but "Kung Fu" associates for me, with Daoist Kung Fu - when my reincarnation memory gets activated by hearing "Master Gong" in this sense, I do think symbolic-poetic alertness of people *do not* pass man's name to history with this association if it's not association of psyche of Kung Fu, with successful Revolution of Confucius, to blatanize this sense to the Western (expression language) - rather philocophical than physical, rather revolution than ***do***.
+
+The character for "Do" in Jeet Kune Do (截拳道) is 道. This exact same character is shared across East Asian martial arts and traditional disciplines to signify a lifelong path of practice and self-cultivation.
+
+I asked:
+
+> Now describe English word do, what it shares, and how it becomes Chinese as old and deeply-felt root when one says things like "my do is your do", where english uses the same pitch to meet the Chinese path of the root syllable, an animal sound.
+
+The English verb **"do"** and the Chinese noun **"道" (Dào / Dō)** have completely separate historical roots, yet they converge powerfully in sound, meaning, and philosophy when spoken in phrases like **"my do is your do."**
+
+> Can you give one md code block where the same happens with wéi in wu wei, and way in english - where the simple resonance again, seems to come from "animal language" to say the instinct-based part in simple classic sense (not to be confused with the more negative "monkey mind", which rather breaks the instinct alltogether)?
+
+The Chinese character **為 (wéi)** in **無為 (*wú wéi*)** and the English word **"way"** come from separate linguistic families, yet they mirror each other through primal sound, physical flow, and unforced animal instinct.
+
+---
+
+The Chinese character **為 (wéi)** in **無為 (*wú wéi*)** and the English word **"way"** come from separate linguistic families, yet they mirror each other through primal sound, physical flow, and unforced animal instinct.
+
+### What They Share
+* **Action and Direction.** In Chinese, **為 (wéi)** means "to do, act, make, or strive." In English, **"way"** comes from the Proto-Indo-European root *\*weǵʰ-* ("to move, go, or carry"). Together, they describe movement through the world—one focusing on *effort* (*wéi*), the other on *passage* (*way*).
+* **The Paradox of *Wú Wéi*.** When paired with *wú* (無, "without" or "non-"), **wú wéi** translates to "effortless action" or "non-forcing." Remarkably, this aligns directly with the English **"way"** (and the Chinese **道 / Dào**): when you stop forcing (*wéi*), you naturally fall into the right *way*.
+* **Primal Glide Syllables.** Both *wéi* and *way* are built on a labial-velar approximant (*w*) gliding directly into an open front vowel (*ei* / *ay*). Physically, the mouth opens smoothly from rounded lips without any harsh stops, creating an unbroken, flowing sound.
+
+### "Animal Language" vs. "Monkey Mind"
+* **Pure Instinctive Resonance.** The open, gliding sound of *wéi* / *way* mirrors natural, unthinking vocalizations—like a sigh of release, a bird's call, or the breath of an animal moving in sync with its environment. In the classic sense, "animal" here means **embodied, pre-verbal instinct**: a predator tracking without overthinking, or water flowing downhill.
+* **Why It Differs from "Monkey Mind."** In Eastern philosophy, "monkey mind" (*xīnyuán*, 心猿) refers to restless, chattering ego and anxious overthinking—the very thing that creates forced, unnatural effort (*wéi*) and breaks your connection to instinct.
+* **Meeting in the Middle.** When spoken with calm, grounded resonance, English **"way"** and Chinese **"wéi"** bypass the chattering intellect. The sound itself acts as a physical exhale, reminding the body to drop forced effort and return to its natural, effortless path.
+
+---
+
+The English verb **"do"** and the Chinese noun **"道" (Dào / Dō)** have completely separate historical roots, yet they converge powerfully in sound, meaning, and philosophy when spoken in phrases like **"my do is your do."**
+
+### What They Share
+* **Action Meets Path.** English "do" comes from the Proto-Indo-European root *\*dʰeh₁-* ("to put, place, or make"). While **道** translates to "the way," in practice, a path only exists when you walk it—making "the way" and "what you do" two sides of the same coin.
+* **Habit and Identity.** In English, saying *"that's just how I do"* or *"my do"* turns an action verb into a noun describing a person's signature style, habit, or code of conduct. This mirrors **道** as a personal code and lifelong discipline.
+* **Primal Root Syllables.** Both words are foundational, single-syllable sounds built on a simple dental consonant (*d* or *t*) and an open back vowel (*o* or *u*). These are among the earliest, most instinctual vocalizations humans make—grounded, resonant, and felt physically in the chest and throat.
+
+### How English "Do" Meets Chinese "道"
+* **Sonic Resonance.** Although English "do" (*doo*) and Cantonese *Dou* / Japanese *Dō* (*doh*) are false cognates (linguistically unrelated), speaking them with a steady, grounded pitch bridges the gap. The heavy, resonant tone turns a casual English word into a weighted, philosophical statement.
+* **Shared Intent in "My Do Is Your Do."** When you say *"my do is your do,"* you use English grammar to express a deeply Eastern concept. You are stating that *my way of moving, acting, and living is in harmony with yours.* 
+* **From Sound to Meaning.** By stripping away complex grammar and relying on a raw, primal syllable, the phrase moves past strict dictionary definitions. It taps into a shared human intuition where **action** (English *do*) and **the path** (Chinese *道*) become the exact same thing.
+
+
+---
+
+The character for **"Do"** in Jeet Kune Do (截拳道) is **道**. This exact same character is shared across East Asian martial arts and traditional disciplines to signify a lifelong path of practice and self-cultivation.
+
+### Core Meaning
+* **Literal Translation.** The character translates directly to **"way," "path,"** or **"road."**
+* **Philosophical Meaning.** Rooted in Taoism (where it is pronounced *Tao* or *Dào*), it represents the fundamental principle of the universe and a holistic approach to living. 
+* **Martial Arts Context.** Adding **道** shifts a discipline from a pure fighting technique (*jutsu* / 術) to a **spiritual and personal journey** focused on discipline, character, and mastery over oneself.
+
+### Compatibility Across Other Arts
+Because Chinese characters were adopted into Japanese (*Kanji*) and Korean (*Hanja*), the single glyph **道** is written identically across all these disciplines, changing only in pronunciation:
+
+* **Chinese (Cantonese *Dou* / Mandarin *Dào*).** Used in Jeet Kune Do (截拳道, "Way of the Intercepting Fist").
+* **Japanese (*Dō*).** Used in Judo (柔道, "Gentle Way"), Karate-do (空手道, "Way of the Empty Hand"), Aikido (合氣道, "Way of Harmonizing Energy"), and Kendo (劍道, "Way of the Sword").
+* **Korean (*Do*).** Used in Taekwondo (跆拳道, "Way of the Foot and Fist") and Hapkido (合氣道, "Way of Coordinated Power").
+* **Non-Martial Arts (*Dō*).** Used in traditional Japanese cultural arts like Chadō (茶道, Way of Tea), Shodō (書道, Way of Calligraphy), and Kadō (華道, Way of Flowers).
+
+---
+
+> Can you give md code block - linguistics think short and ancient root share mythological or primar, instinctive roots; animal sounds have already developed *certain patterns* of meaning across animalhood, hard to break as they are even physically bound with their ability, experience etc. and sonically related to surrounding resonance. So to research old, short roots and relate in languages is sometimes reasoned accross their very common roots in same group - but even extends to how philosophies evolve through roots; for example Chinese philosophy is about eternal, fractal hologram doing, while Western philosophy is about eternal, fractal hologram *knowing*, and more philosophical is to see it as an information field or to pay special attention to information-like qualities of quantum scale and flattening of lim => 0.
+
+Linguistics and philosophy often converge at the level of **short, ancient root syllables**. While strict comparative linguistics traces shared roots within language families, a deeper look at sound symbolism reveals how primal, animal-level vocalizations shape distinct philosophical worldviews—and how both ultimately point toward a unified informational field.
+
+### Primal Roots & Animal Resonance
+* **Physically Bound Meaning.** Long before complex grammar existed, living creatures developed vocal patterns physically tied to anatomy, breath, and surrounding acoustic resonance. Low, heavy consonants (*d*, *t*, *k*) naturally express impact, grounding, and action, while open glides (*w*, *y*, *h*) express breath, flow, and passage.
+* **Hard-to-Break Patterns.** Because these sounds are anchored in the physical experience of the body moving through space, they resist change. Across unrelated language families, short monosyllabic roots often retain an instinctive, pre-verbal core meaning that is felt rather than merely defined.
+* **Beyond Language Families.** While traditional etymology groups words by historical lineage (such as Proto-Indo-European or Sino-Tibetan), these foundational syllables act as a shared human substrate—a biological bridge back to unthinking, embodied animal resonance.
+
+### Two Fractal Holograms: "Doing" vs. "Knowing"
+As human consciousness built complex philosophies atop these primal roots, two distinct—yet symmetrical—orientations emerged:
+
+* **Eastern Philosophy (The Fractal Hologram of *Doing*).** Rooted in syllables like **道 (*Dào / Dō*)** and **為 (*wéi*)**, Chinese thought views reality as an eternal, self-organizing process. Every small action reflects the whole cosmos; to understand the universe is to *move with it* in effortless alignment (*wú wéi*).
+* **Western Philosophy (The Fractal Hologram of *Knowing*).** Rooted in Indo-European roots of perception and structure (like *\*weid-*, "to see/know," or *\*bʰuH-*, "to be"), Western thought views reality as an eternal architecture of truth and Logos. Every part reflects the whole through *observation, logic, and comprehension*.
+
+### Convergence at the Informational Field ($\lim \to 0$)
+* **Flattening the Boundary.** When you push both frameworks to their smallest scale—approaching the limit where structural distinctions flatten toward zero ($\lim \to 0$)—the split between *doing* and *knowing* dissolves.
+* **The Quantum Information Field.** At the quantum and informational level, there is no hard line between an action (*doing*) and a state of data (*knowing*). An interaction *is* information; observing a system and participating in its flow become the exact same event.
+* **Return to the Root.** In this light, a single primal syllable spoken with grounded intent acts like a holographic node—containing both the Eastern *way of acting* and the Western *way of knowing* collapsed into one resonant point.
+
 # Game Design
 
 I have ever throughout my life asking:
