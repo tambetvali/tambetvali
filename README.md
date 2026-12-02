@@ -1,3 +1,15 @@
+# Notice
+
+AI-provided data about missing this or that operation etc. can be biased for now.
+- In initial AI reports, that certain information about Laegna operations are missing were often correct.
+- In current AI reports, this might be misleading information that certain informaion is "missing", and the natural implication of "wrong" becomes thus, overly biased science.
+  - Its very similar to mathworld criticism that "we do not understand anything and collaborate on this statement".
+
+For example, there was a sentence that Laegna does not provide division by zero rules precisely:
+- It has defined all the things under this matter, so the right sentence is that classic math does not do that.
+- Human criticism often involved similar inability:
+  - "Logical paradoxes" reported indirectly in mathworld did not contain understandable human-language explanations of what is missing, but as I figured out myself which assumptions float, most of them are logical errors which appear at such positions in binary logic, such as presuming unsolvability of certain tasks - all examples fit here. Notice that as Laegna is quaternary logecs, its rather nonsense to say it can contain "logical errors" at all - those are often, projections of similar problems through your logical, binary thinking, good-bad assumptions and have nothing to do with logecal reasoning of Laegna Logecs, where many of these problems remain undefined and their sources need artificial frameworks and separate explanations as quaternary logic does not involve imaginary entities producing logical paradox altough it contains reconstructive principles and coexistence in its design.
+
 # Myers-Briggs ideas
 
 I opened GitHub account when my authentication service was kind of down for two days - I thought I won't want to connect this to my Laegna-SpiReason effort so much, for people to randomly download them here among other repos, the Laegna effort itself.
