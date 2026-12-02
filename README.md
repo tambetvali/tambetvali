@@ -1,5 +1,9 @@
 # Notice
 
+![Warning](Gfx/Warning.png)
+
+<br>
+
 AI-provided data about missing this or that operation etc. can be biased for now.
 - In initial AI reports, that certain information about Laegna operations are missing were often correct.
 - In current AI reports, this might be misleading information that certain informaion is "missing", and the natural implication of "wrong" becomes thus, overly biased science.
@@ -20,6 +24,18 @@ The typical critics:
 - For "there are logical mistakes" etc.
   - I saw many comments where I have solved tasks, and it was explained that human naturally does this way but logically can not.
     - This kind of critics is nonsense - as said, Laegna is not logic and mapping advanced sentences directly to logic and math, are defined to give paradoxes. This is not a bug it's expected behaviour, and texts are inheretly designed to be arrogant - really, I did not want to "solve" them, but to make sure that these errors appear ASAP and scope you to reliable, local, materialistic scopes where you can behave.
+
+Mostly one can see those people fail the spiritual life even in degrees which are proven and known by philosophy:
+- For example many who would *have a certain emotion in look when I talk about meditation*, have not fullfilled basic efficient human mind development models to prove their direct superior efficiency but they also need to debunk others; hearing all the mistakes of your losers is funny about things we have gone to *ease* with, such as thinking our human lives from somewhere higher as well, not running into situations like addicts, based on some short-hand feeling, and not talking like shit, as if our old good words today mean just that - a moral failure. Moral failures are known to be permiddable, by falsification, and rather by models which do not support them at all on any level which can be reasoned on behalf and against. But to discuss psychological development models, one should be able to list precise models they used for advantage.
+
+Warning also on behalf of natural healing:
+- I live here in Spain, in place where I see people who are "older", lost abilities to flex, to walk, to be physically intense and childlike.
+  - This type of sickness is commonly seen as inevitable.
+  - I am *completely unable* to see any other thing than missing lifelong training and development, because:
+    - I routinely break my body similarly to these "old", getting similar problems, because as Viking I like overkilling the body, ruining and messing with it.
+    - I can see the level of exercise needed to overcome those problems which are provoked by life itself, and common living, is small and definitely, in this context of normal human disabilities as they get older, are mostly only a missing training.
+      - Warning: doing heavy physical load for biggest amounts possible is also *lack of effortless daoist training* and it's not guaranteed that higher force helps you listening at your girfriend or having the picture on wall straight. It does not necessarily bring you everyday flow of activities which upgrade energies, and examples who heavily failed because of training are not what is meant - what is meant are the methods originally criticized.
+      - I have seen lately: people who were advocates against meditations, mental and physical training, have lost basic capabilities and look like animals in sense of many particular errors, like estimating and believing there is much more fighting and trouble among us, and explaining such troubles by imagines follow-up situations to love, work, compassionate stories. These are moral failures.
 
 # Myers-Briggs ideas
 
