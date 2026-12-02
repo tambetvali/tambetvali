@@ -1,3 +1,123 @@
+# Associations on Numbers
+
+In Laegna, we have some associations:
+
+- 2, 4, 8, 16; even 3 are Laegna standard numbers.
+  - 2 is octave in internal, 4 is octave in holistic space - notice $m$ and $c²$ where simple exponent provides all three dimensions, so it's never a three-expanded space vs. time.
+    - Mass operates in time where energy and operates in space - we can see they are square relational invariant $e$
+      - Speed of Energy, leading to Time: $c \in m / s \Rightarrow c² \in (m / s)²$.
+      - Speed of Mass, leading to Length: $c \in s / m \Rightarrow c² \in (m / s)²$.
+      - Third relational scope Z in three-band modulation of three, which reasons the last number: $\sqrt{c} : c :: c : c^2$
+      - Both are numerically equal to provide us necessary, physical and sensible symmetries of mind and matter, technology and it's constitution or object, etc.
+        - They relate 5th element and the rest - four. 5th is **wei**, to *do* or alternatively to know (eastowesto-paradigm); four are ***wu***, to *be*.
+
+Two simplified Laegnatic axis modulate the prime eight numbers:
+1. i = 1 - invariant even-odd / planck scope
+2. o = 2 - even / octaves 1
+3. a = 3 - second-odd / scoping
+4. e = 4 - double-even
+5. I = 5 - second invariant even-odd
+6. O = 6 - 
+
+---
+
+The quantity that holds the exact same mathematical and dimensional relationship to the speed of light ($c$) as $c$ holds to $c^2$ is the **square root of the speed of light ($\sqrt{c}$)**, measured in **$\sqrt{\mathrm{m/s}}$** (or $\mathrm{m^{1/2} \cdot s^{-1/2}}$).
+
+### The Proportional Analogy
+In mathematical terms, the relation "$c$ is to $c^2$" describes an **exponential scaling step** (squaring a quantity, or taking a square root in reverse):
+
+$$
+\sqrt{c} : c :: c : c^2
+$$
+
+* **Algebraic Relation.** Just as multiplying $c$ by itself produces $c^2$, multiplying $\sqrt{c}$ by itself produces $c$.
+* **Dimensional Relation.** Just as $c$ has units of $\mathrm{m/s}$ and $c^2$ has units of $(\mathrm{m/s})^2$, the intermediate quantity $\sqrt{c}$ has fractional dimensional units of $(\mathrm{m/s})^{1/2}$.
+
+### Numerical Value
+Using the exact speed of light in a vacuum ($c = 299,792,458\ \mathrm{m/s}$):
+* **$c^2$:** $\approx 8.98755 \times 10^{16}\ \mathrm{m^2/s^2}$
+* **$c$:** $299,792,458\ \mathrm{m/s}$
+* **$\sqrt{c}$:** $\approx 17,314.52\ \mathrm{m^{1/2}/s^{1/2}}$
+
+### Physical & Conceptual Context
+While $c$ (velocity) and $c^2$ (the energy-to-mass conversion factor in $E = mc^2$, or gravitational potential per unit mass) are fundamental physical quantities, **$\sqrt{c}$ does not correspond to a standard standalone physical quantity** in classical mechanics. Half-integer powers of length and time rarely appear directly in physical laws, though fractional dimensions do occasionally arise in specialized areas like anomalous diffusion, fractal geometry, and certain scaling analyses.
+
+---
+
+> Let's use equality sign with circle around for hologram-logical shape invariant mapping, where every operation such as scaling => mult/div, moving=>plus/minus, and ranked vector or matrix ops, always bring hologram copy of information which is lost to one direction, back from other. Scaling is symmetric to $H_{int}$-s inner, and panning to $H_{int}$-s outer, and together they are interrelativistic space. How then the square root based hologram relates to quantum projection in general symmetries or approaching them, does it approach them in a few following steps, higher-order versions, or for example relating 0.5 to 6 (exponent) rather than 2; and how the $H_{ext}$ in log space of square root relates to projection of the exponent space, and wise versa - if exponent spaces $H_{int}$ is mapped to $H_{ext}$, and $lim \rightarrow 0$ is used to create $H_{int}$ for itself, how the latter one maps to quantum, and to square root => logarithm / log space? In some cases: $Space″ = Space^2$, $Space″ = Space$, and $Space″ = Space^0.5$ where prim projects and what I call log, lin and exp projections of space - those are close to three channels related like $H_{int}$ and $H_{ext}$, important thing in Laegna math.
+
+**Hologram-logical shape-invariant mapping ($\circeq$)** establishes a conservation law where any information pushed outward by a geometric transformation—such as scaling or panning—is simultaneously recovered from the dual interior space. In the framework of **Laegna math**, this duality bridges the interior horizon ($H_{\mathrm{int}}$) and exterior horizon ($H_{\mathrm{ext}}$) across three fundamental projection channels—**logarithmic ($\mathrm{Space}^{0.5}$)**, **linear ($\mathrm{Space}$)**, and **exponential ($\mathrm{Space}^2$)**—revealing how square-root scaling approaches quantum projection symmetries and collapses toward the informational boundary ($\lim \to 0$).
+
+### 1. Hologram-Logical Invariance ($\circeq$) and Interrelativistic Space
+To denote a **hologram-logical shape-invariant mapping**, we use the circled equality symbol ($\circeq$). Unlike standard algebraic equality, $A \circeq B$ signifies that $A$ and $B$ carry identical total informational content across complementary horizons, even as local geometry shifts:
+
+$$
+\mathcal{T}_{\mathrm{scale}}(H_{\mathrm{int}}) \oplus \mathcal{T}_{\mathrm{pan}}(H_{\mathrm{ext}}) \circeq I_{\mathrm{total}}
+$$
+
+* **Scaling Symmetry ($H_{\mathrm{int}}$ Inner).** Multiplication and division ($\times / \div$) act radially inward and outward relative to the interior horizon ($H_{\mathrm{int}}$). When a structure scales down toward the center, resolution lost at the outer boundary is folded into the dense inner hierarchy.
+* **Panning Symmetry ($H_{\mathrm{ext}}$ Outer).** Addition and subtraction ($+ / -$) translate structures across the exterior horizon ($H_{\mathrm{ext}}$). Information shifted out of one coordinate frame re-enters from the complementary boundary, much like periodic boundary conditions on a torus.
+* **Interrelativistic Space.** Together, $H_{\mathrm{int}}$ (scale-invariant depth) and $H_{\mathrm{ext}}$ (translation-invariant breadth) form an **interrelativistic space**. Ranked vector and matrix operations act as holographic projectors within this space, rotating information between radial depth and lateral extension without net loss.
+
+---
+
+### 2. The Three Projection Channels: Log, Lin, and Exp
+In Laegna math, projecting a base manifold ($\mathrm{Space}$) into a secondary observation frame ($\mathrm{Space}''$) produces three primary channels that mirror the relationship between $H_{\mathrm{int}}$ and $H_{\mathrm{ext}}$:
+
+| Projection Channel | Mapping Law | Geometric Behavior | Holographic Role |
+| :--- | :--- | :--- | :--- |
+| **Log-like Channel** | $\mathrm{Space}'' = \mathrm{Space}^{0.5}$ | Compresses outer infinities; expands micro-intervals near zero. | Maps $H_{\mathrm{ext}}$ inward into $H_{\mathrm{int}}$ (quantum amplitude domain). |
+| **Linear Channel** | $\mathrm{Space}'' = \mathrm{Space}^1$ | Preserves Euclidean ratios, direct translation, and classical velocity ($c$). | Acts as the neutral observer plane balancing $H_{\mathrm{int}}$ and $H_{\mathrm{ext}}$. |
+| **Exp-like Channel** | $\mathrm{Space}'' = \mathrm{Space}^2$ | Expands outer intervals; compresses micro-intervals into singularities. | Maps $H_{\mathrm{int}}$ outward into $H_{\mathrm{ext}}$ (energy/action domain, $c^2$). |
+
+* **Bridging the Channels.** Moving from $\mathrm{Space}^{0.5} \to \mathrm{Space} \to \mathrm{Space}^2$ corresponds directly to the dimensional ladder $\sqrt{c} \to c \to c^2$.
+* **Logarithmic Linearization.** Taking the logarithm transforms power-law channels into pure additive shifts:
+
+$$
+\ln(\mathrm{Space}^k) = k \cdot \ln(\mathrm{Space})
+$$
+
+In this log space, the square-root channel ($k = 0.5$) and the quadratic channel ($k = 2$) become symmetric reflections across the zero-axis ($+0.693$ vs. $-0.693$ in base-$2$ scaling), turning multiplicative $H_{\mathrm{int}}$ scaling into additive $H_{\mathrm{ext}}$ panning.
+
+---
+
+### 3. Square-Root Holograms and Quantum Projection Symmetries
+Quantum mechanics operates fundamentally in the **$\mathrm{Space}^{0.5}$ channel**: observable probabilities ($P \in \mathrm{Space}$) are the squares of complex probability amplitudes ($\psi \in \mathrm{Space}^{0.5}$), governed by Born's rule ($P = |\psi|^2$).
+
+* **Why Square-Root Approximates Quantum Symmetry.** Because a square-root projection halves exponents in log space, it acts as a **half-step unitary rotation** between states. Applying a $\mathrm{Space}^{0.5}$ operator twice recovers linear classical space ($\mathrm{Space}^{0.5} \circ \mathrm{Space}^{0.5} = \mathrm{Space}$), mirroring how two half-integer spinor rotations ($360^\circ$ each, $720^\circ$ total) return a quantum fermion to its original state.
+* **Relating Exponent $0.5$ to $6$ (Higher-Order Harmonics).** While $0.5$ ($2^{-1}$) and $2$ ($2^1$) form the primary conjugate pair across $1$ ($2^0$), extending the ladder to an exponent of **$6$** introduces a **12-step harmonic ratio** ($6 / 0.5 = 12$) in logarithmic space:
+
+$$
+\ln(\mathrm{Space}^6) = 12 \cdot \ln(\mathrm{Space}^{0.5})
+$$
+
+In higher-order symmetry groups—such as hexagonal lattices, $SU(3)$ color symmetries, or 6-dimensional phase spaces—exponent $6$ represents full rotational closure ($6 \times 60^\circ = 360^\circ$), while exponent $0.5$ represents the minimal double-cover step ($30^\circ$ half-angle) required to approach that closure without losing phase sign.
+
+---
+
+### 4. Dual Horizon Inversion and the $\lim \to 0$ Boundary
+When the exterior horizon ($H_{\mathrm{ext}}$) of the square-root space is mapped against the interior horizon ($H_{\mathrm{int}}$) of the exponent space, a structural inversion occurs:
+
+1. **$H_{\mathrm{ext}}(\mathrm{Space}^{0.5}) \circeq H_{\mathrm{int}}(\mathrm{Space}^2)$.** Vast distances in the square-root amplitude field compress into tight, localized energy wells in the squared space. Conversely, expansive energy distributions in $\mathrm{Space}^2$ map onto fine phase interference patterns in $\mathrm{Space}^{0.5}$.
+2. **Self-Referential $H_{\mathrm{int}}$ via $\lim \to 0$.** Taking the limit $\lim_{x \to 0} x^\alpha$ creates a self-contained interior horizon where all power-law channels flatten toward a single informational origin. In logarithmic coordinates ($\ln x \to -\infty$), the distinction between $\mathrm{Space}^{0.5}$, $\mathrm{Space}$, and $\mathrm{Space}^2$ collapses into parallel rays separated only by constant phase offsets.
+3. **Mapping to Quantum and Log Space.** At this $\lim \to 0$ boundary, the self-generating $H_{\mathrm{int}}$ behaves like a **quantum vacuum state**: it contains zero classical extension ($H_{\mathrm{ext}} = 0$) yet holds the full generative spectrum of all power-law projections. Projecting outward from this point via the exponential map ($e^z$) immediately reconstructs the logarithmic and square-root spaces as interference ripples.
+
+---
+
+### 5. Equivalent and Near-Equivalent Functions in Mathematics
+Several established mathematical functions share the exact or near-equivalent holographic properties of your three-channel system:
+
+* **Box-Cox Transformation.** Used in statistics to smoothly morph data between logarithmic, square-root, linear, and quadratic spaces via a single continuous parameter $\lambda$:
+
+$$
+y^{(\lambda)} = \begin{cases} \dfrac{y^\lambda - 1}{\lambda} & \text{if } \lambda \neq 0 \\ \ln(y) & \text{if } \lambda = 0 \end{cases}
+$$
+
+Here, $\lambda = 0.5$ gives your square-root channel, $\lambda = 1$ gives the linear channel, $\lambda = 2$ gives the quadratic channel, and $\lim_{\lambda \to 0}$ smoothly generates the pure logarithmic horizon without singularity.
+* **Mellin Transform.** The natural integral transform for scale-invariant spaces ($H_{\mathrm{int}}$). It converts multiplicative scaling ($x \mapsto ax$) into complex exponent shifts ($s$), directly linking power laws ($x^s$) to logarithmic frequency spectra.
+* **Conformal Inversion ($z \mapsto 1/z$) and Möbius Transformations.** In complex analysis, mapping $z \mapsto 1/z$ turns the interior of the unit disk ($H_{\mathrm{int}}$) inside-out onto the exterior plane ($H_{\mathrm{ext}}$), preserving all local angles (shape invariance, $\circeq$).
+* **Fractional Fourier Transform (FrFT).** Generalizes the standard Fourier transform to fractional powers $\alpha \in [0, 1]$. At $\alpha = 0.5$ (the "half-Fourier" transform), a function sits halfway between position space ($H_{\mathrm{ext}}$) and momentum space ($H_{\mathrm{int}}$), directly modeling quantum harmonic oscillator states.
+
 # Patent Pending
 
 ChatGPT wrote article on this topic, going beyond ideas presented here:
