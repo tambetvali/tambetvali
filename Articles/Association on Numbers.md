@@ -1,4 +1,4 @@
-This is Google AI rewrite of [this post](https://github.com/tambetvali/tambetvali#associations-on-numbers):
+This is Google AI rewrite of [this post](https://github.com/tambetvali/tambetvali#associations-on-numbers), which also has AI extensions and additional math:
 
 # Associations on Numbers
 
