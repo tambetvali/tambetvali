@@ -5,6 +5,8 @@ ChatGPT wrote article on this topic, going beyond ideas presented here:
 
 <br>
 
+![Mandala](Gfx/Mandala.png)
+
 ---
 
 # Patent Pending
