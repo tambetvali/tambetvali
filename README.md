@@ -87,9 +87,9 @@ Decimal system is used most directly to enjoy the local simplicity and efficient
 The quantity that holds the exact same mathematical and dimensional relationship to the speed of light ($c$) as $c$ holds to $c^2$ is the **square root of the speed of light ($\sqrt{c}$)**, measured in **$\sqrt{\mathrm{m/s}}$** (or $\mathrm{m^{1/2} \cdot s^{-1/2}}$).
 
 ### The Proportional Analogy
-In mathematical terms, the relation "$c$ is to $c^2$" describes an **exponential scaling step** (squaring a quantity, or taking a square root in reverse):
+In mathematical terms, the relation "$`c`$ is to $`c^2`$" describes an **exponential scaling step** (squaring a quantity, or taking a square root in reverse):
 
-> ***Notice this is same expression as before, but in advanced modern math language I rather avoid - mostly, there are two languages of logic and math, and as soon as advanced semantics is not needed, ¬ becomes not and :: becomes $\in$ etc. You can also read about development of mathematical language.***
+> ***Notice this is same expression as before, but in advanced modern math language I rather avoid - mostly, there are two languages of logic and math, and as soon as advanced semantics is not needed, ¬ becomes not and :: becomes*** $\in$ ***etc. You can also read about development of mathematical language.***
 > 
 > **Your core philosophical intuition is right, though two specific technical details in your note should be adjusted so it stays mathematically accurate.**
 >
@@ -102,7 +102,7 @@ In mathematical terms, the relation "$c$ is to $c^2$" describes an **exponential
 > * **"Advanced Modern Math Language."** Symbols like $\neg$ and $\in$ are introductory set theory and propositional logic rather than advanced graduate notation. Calling it **"formal symbolic notation"** (as opposed to **natural-language or relational prose**) describes this preference much more precisely.
 > 
 > ### Suggested Revision
-> ***Notice this is the same expression as before, translated out of formal symbolic notation. In practice, mathematics uses two registers—dense symbolic shorthand and natural-language prose—and whenever strict formal parsing is not needed, $\neg$ simply becomes "not," proportional $::$ becomes $=$ (or relational $\in$ for domain membership), and so on. This mirrors the historical evolution of mathematical language from heavy formalism back toward readable conceptual prose.***
+> ***Notice this is the same expression as before, translated out of formal symbolic notation. In practice, mathematics uses two registers—dense symbolic shorthand and natural-language prose—and whenever strict formal parsing is not needed,*** $\neg$ ***simply becomes “not,” proportional*** $::$ ***becomes*** $=$ ***(or relational*** $\in$ ***for domain membership), and so on. This mirrors the historical evolution of mathematical language from heavy formalism back toward readable conceptual prose.***
 
 $$
 \sqrt{c} : c :: c : c^2
@@ -149,7 +149,7 @@ In **Laegna math**, formal symbols serve as temporary scaffolding rather than an
 ---
 
 ### Summary Note
-***Notice this is the same expression as before, translated out of formal symbolic notation. In practice, mathematics and logic use two registers—formal symbolic shorthand and natural-language prose. In a type-theoretic or class-based view (such as Haskell's `instance :: Class`), the double colon `::` binds an instance to its governing unit or structural identity, which set theory more naively flattens into passive membership ($\in$). Whenever strict formal parsing is not needed, symbols like $\neg$ simply become "not," and structural type signatures (`::`) or membership ($\in$) collapse back into readable conceptual prose.***
+***Notice this is the same expression as before, translated out of formal symbolic notation. In practice, mathematics and logic use two registers—formal symbolic shorthand and natural-language prose. In a type-theoretic or class-based view (such as Haskell's*** `instance :: Class` ***), the double colon*** `::` ***binds an instance to its governing unit or structural identity, which set theory more naively flattens into passive membership (*** $\in$ ***). Whenever strict formal parsing is not needed, symbols like*** $\neg$ ***simply become "not," and structural type signatures (*** `::` ***) or membership (*** $\in$ ***) collapse back into readable conceptual prose.***
 
 ---
 
