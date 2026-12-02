@@ -1,3 +1,5 @@
+This is Google AI rewrite of [this post](https://github.com/tambetvali/tambetvali#associations-on-numbers):
+
 # Associations on Numbers
 
 In Laegna, we have some associations:
