@@ -12,12 +12,17 @@ In Laegna, we have some associations:
         - They relate 5th element and the rest - four. 5th is **wei**, to *do* or alternatively to know (eastowesto-paradigm); four are ***wu***, to *be*.
 
 Two simplified Laegnatic axis modulate the prime eight numbers:
-1. i = 1 - invariant even-odd / planck scope
-2. o = 2 - even / octaves 1
-3. a = 3 - second-odd / scoping
-4. e = 4 - double-even
-5. I = 5 - second invariant even-odd
-6. O = 6 - 
+1. *i* = ***1*** - invariant even-odd / planck scope
+2. *o* = ***2*** - even / octaves 1
+3. *a* = ***3*** - second-odd / scoping
+4. *e* = ***4*** - double-even
+5. **I** = **5** - second invariant even-odd. second octave even-odd, and it symbolizes the external, the unifier - the decimal system has this as center, and center is external zero.
+   - Double-even from above!
+7. **O** = **6** - six scopes, extension to three - three doubled is double-odd. second octave half-even. second-odd from above, top-down scoping.
+8. **A** = **7** - odd from above, same combinator level to 8 as 3 is to 4, it forms second octave odd. even from above.
+9. **E** = **8** - this is triple-even. second octave full-even, neutral from above.
+
+***0*** and ***8*** symmetrize to *u* and *U* - zero below and above; they are symmetries to whole prev. and next octave.
 
 ---
 
