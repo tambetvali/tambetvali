@@ -37,3 +37,21 @@ Much beyond was dismissed as single html file to be generated once and regarded 
 ---
 
 [Ideavo version](https://ideavo-project-cmx60rdgy09oump07i7u04tos-ic1f35d5p.vercel.app) has other nice qualities but I don't know whether they allow to connect it with age.
+
+---
+
+Example task for AI generator such as RationalGo which is asked, among first things, to image Renderful - RationalGo might create games, while Renderful renders bulk amount of low-quality images - referring to this page:
+
+> https://github.com/tambetvali/tambetvali/tree/main/Articles/GameHomePage - we need to make this game. Renderful should give bulk images, while mix of 2D, 3D etc. should be used.
+> 
+> Game occurs in virtual environment:
+> - The past memory-based questions, present questions, future estimations, visions, hopes fears and zen.
+> - Personality type estimations, where probabilities, progress bars and actual results are changing; each equally exciting in easy mode.
+> - Situations change in mental map, where parameters of map are changing the background, colors, situation etc. - each image should be transparent-background, possibly tiled if can get quality ones with correct coordinates, usabe with CSS or renderer effects to provide lighting etc., so initial images might provide different color maps and masks if processed intelligently into realistic seeming; for example same renderings of characters appear again, but in different composition and effects. User in symbolic realm passes bridges, walks streets etc., but each hidden parameter or dimension of essential transformation of personality calculation decides them.
+> 
+> Strategic dimensions:
+> - "You appear in place of luck." is written; "You are 20 years old, 10 years in past, as you was there."; the picture appears with luck symbolics, an actual-place resemblance. User can choose to describe their strategic choices, such as Zen or Excess, Addiction or Need for More. As they click one of those four, the story goes on - next position is estimated, and proper stream of events, places etc goes.
+> - As it's multidimensional, symbolic realm - on one scale one moves through mental heavens and hells, at other scale through being brave or less which might be about clothes which become more specific, and streets, rivers etc. symbolize something and appear on big map as possible goes; changing the scale level up allows more angles and dimensions, if only subset of roads builds complex network - this is *exactly* the calculation of personality type, where places are what you are, and changes are what is found out, and situations to solve are questions. You see a movie of you.
+> - The present time also relates to past, present and future - where ambigious time appears, through connection of two times, multiple ends might appear in each such as "Afterthought: did you later doubt in this?" With remark: later was 5 years ago from now, 5 years later from back then where you mental-travel now.
+> 
+> It mixes the environment and story, and it still looks like real map because transformations can occur, such as being only in cities or only in sad places.
