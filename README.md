@@ -186,7 +186,7 @@ $$
 \ln(\mathrm{Space}^k) = k \cdot \ln(\mathrm{Space})
 $$
 
-In this log space, the square-root channel ($k = 0.5$) and the quadratic channel ($k = 2$) become symmetric reflections across the zero-axis ($+0.693$ vs. $-0.693$ in base-$2$ scaling), turning multiplicative $H_{\mathrm{int}}$ scaling into additive $H_{\mathrm{ext}}$ panning.
+In this log space, the square-root channel ($k = 0.5$) and the quadratic channel ($k = 2$) become symmetric reflections across the zero-axis ($+0.693$ vs. $-0.693$ in base-$`2`$ scaling), turning multiplicative $H_{\mathrm{int}}$ scaling into additive $H_{\mathrm{ext}}$ panning.
 
 ---
 
