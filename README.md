@@ -1,3 +1,7 @@
+![Associations on Numbers](Gfx/Associations%20on%20Numbers.png)
+
+<br>
+
 # Associations on Numbers
 
 [Here](https://github.com/tambetvali/tambetvali/blob/main/Articles/Association%20on%20Numbers.md) is Google AI polished version of the following, not containing it's own already polished explanations.
@@ -222,6 +226,8 @@ Here, $\lambda = 0.5$ gives your square-root channel, $\lambda = 1$ gives the li
 * **Mellin Transform.** The natural integral transform for scale-invariant spaces ($H_{\mathrm{int}}$). It converts multiplicative scaling ($x \mapsto ax$) into complex exponent shifts ($s$), directly linking power laws ($x^s$) to logarithmic frequency spectra.
 * **Conformal Inversion ($z \mapsto 1/z$) and Möbius Transformations.** In complex analysis, mapping $z \mapsto 1/z$ turns the interior of the unit disk ($H_{\mathrm{int}}$) inside-out onto the exterior plane ($H_{\mathrm{ext}}$), preserving all local angles (shape invariance, $\circeq$).
 * **Fractional Fourier Transform (FrFT).** Generalizes the standard Fourier transform to fractional powers $\alpha \in [0, 1]$. At $\alpha = 0.5$ (the "half-Fourier" transform), a function sits halfway between position space ($H_{\mathrm{ext}}$) and momentum space ($H_{\mathrm{int}}$), directly modeling quantum harmonic oscillator states.
+
+---
 
 # Patent Pending
 
