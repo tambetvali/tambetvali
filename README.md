@@ -1,7 +1,7 @@
 # Patent Pending
 
 ChatGPT wrote article on this topic, going beyond ideas presented here:
-- [The Fractal Hologram of Mind - Axioms of Ethics, Evolution, Language, Nature and the Informational Cosmos.md](Articles/The Fractal Hologram of Mind - Axioms of Ethics, Evolution, Language, Nature and the Informational Cosmos.md)
+- [The Fractal Hologram of Mind - Axioms of Ethics, Evolution, Language, Nature and the Informational Cosmos.md](Articles/The%20Fractal%20Hologram%20of%20Mind%20-%20Axioms%20of%20Ethics%2C%20Evolution%2C%20Language%2C%20Nature%20and%20the%20Informational%20Cosmos.md)
 
 <br>
 
