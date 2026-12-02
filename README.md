@@ -1,5 +1,14 @@
 # Patent Pending
 
+ChatGPT wrote article on this topic, going beyond ideas presented here:
+- [The Fractal Hologram of Mind - Axioms of Ethics, Evolution, Language, Nature and the Informational Cosmos.md](Articles/The Fractal Hologram of Mind - Axioms of Ethics, Evolution, Language, Nature and the Informational Cosmos.md)
+
+<br>
+
+---
+
+# Patent Pending
+
 Let's look at Axiomatic of Christ:
 - Game theoretic: play repeated game of playing good or bad yourself, while others play good or bad.
   - Christ reaches "play good".
