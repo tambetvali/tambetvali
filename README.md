@@ -65,7 +65,6 @@ The English verb **"do"** and the Chinese noun **"道" (Dào / Dō)** have compl
 * **Shared Intent in "My Do Is Your Do."** When you say *"my do is your do,"* you use English grammar to express a deeply Eastern concept. You are stating that *my way of moving, acting, and living is in harmony with yours.* 
 * **From Sound to Meaning.** By stripping away complex grammar and relying on a raw, primal syllable, the phrase moves past strict dictionary definitions. It taps into a shared human intuition where **action** (English *do*) and **the path** (Chinese *道*) become the exact same thing.
 
-
 ---
 
 The character for **"Do"** in Jeet Kune Do (截拳道) is **道**. This exact same character is shared across East Asian martial arts and traditional disciplines to signify a lifelong path of practice and self-cultivation.
