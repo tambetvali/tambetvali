@@ -1,5 +1,7 @@
 # Associations on Numbers
 
+[Here](https://github.com/tambetvali/tambetvali/blob/main/Articles/Association%20on%20Numbers.md) is Google AI polished version of the following, not containing it's own already polished explanations.
+
 In Laegna, we have some associations:
 
 - 2, 4, 8, 16; even 3 are Laegna standard numbers.
