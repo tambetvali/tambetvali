@@ -1,3 +1,11 @@
+##### Prototyping / trying to generate with an AI
+
+# [Prototype]()
+
+This is the test version I made with AI based on the content, which now has enough formats to satisfy some AI's.
+
+---
+
 This is the home page for the following game, currently in design mode and later, the finished one appears here; initially this [post](https://github.com/tambetvali#game-design):
 
 # Game Design
