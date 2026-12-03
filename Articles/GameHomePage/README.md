@@ -1,6 +1,6 @@
 ##### Prototyping / trying to generate with an AI
 
-# [Prototype]()
+# [Prototype](https://api.cinevva.com/play/game-mx7roe8x-ie1r/v1/?ref=cf1b2cc4-480b-42f2-bddf-6d176d8f2480)
 
 This is the test version I made with AI based on the content, which now has enough formats to satisfy some AI's.
 
