@@ -55,3 +55,11 @@ Example task for AI generator such as RationalGo which is asked, among first thi
 > - The present time also relates to past, present and future - where ambigious time appears, through connection of two times, multiple ends might appear in each such as "Afterthought: did you later doubt in this?" With remark: later was 5 years ago from now, 5 years later from back then where you mental-travel now.
 > 
 > It mixes the environment and story, and it still looks like real map because transformations can occur, such as being only in cities or only in sad places.
+
+---
+
+Task can also use the final documents:
+
+| Link | Description |
+| :--: | :---------: |
+| [GameHomePage](https://github.com/tambetvali/tambetvali/tree/main/Articles/GameHomePage) | produce the game, use the README for intro and links, and Supertask for ChatGPT's grand compilation of this idea in context of my other works; you are free to use surrounding repos but especially, use the content in my gitlab.com/tambetvali account, as SpiReaton => Laegna Gambling are new idea of addictive scoring beyond gambling. |
