@@ -1,3 +1,13 @@
+# Three Books
+
+Laegna Canonical Print Layout is now three books:
+- [SpiReason](https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/SpiReasonThreeBooksPreview/SpiReason_First_Edition.pdf)
+- [SpiReason Studies](https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/Kybalion_Studies_CoPilot_Proto.pdf)
+- [SpiReason Edition of Kybalion](https://github.com/tambetvali/DbZ-Laegna-Division-By-Zero.md/blob/main/Kybalion/SpiReason%20Editions/ChatGPT%20Editions/Alternatives/SpiReason-Kybalion.pdf) - early prototype by ChatGPT.
+  - Classic Hermetic text with SpiReason and AI comments, rather than 18th century science.
+  - Fully designed PDF book will be given later and will be complete rebuild with [this design](https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/SpiReasonThreeBooksPreview/SpiReason_Kybalion_Edition_Preview.pdf).
+  - It has github [home page](https://github.com/tambetvali/DbZ-Laegna-Division-By-Zero.md/blob/main/Kybalion/README.md#temporal-flow-aspect-of-hermetics-alchemy-and-moreover-kybalion) with most laegnaish edition which will remain there.
+
 # Status Report: Laegna Web Ecosystem
 
 [Three book Previews of SpiReason](https://github.com/tambetvali/LaegnaPDFSources/tree/main/SpiReasonSonnetEditionDraft/SpiReasonThreeBooksPreview)
