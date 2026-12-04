@@ -6,6 +6,8 @@ I had to clarify to ChatGPT:
 
 # Article by CoPilot.
 
+- Initiated by this [post](https://github.com/tambetvali/tambetvali/blob/main/Articles/E-Motion.md).
+
 Article follows.
 
 ---
