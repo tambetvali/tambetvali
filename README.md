@@ -1,3 +1,21 @@
+# I have emotions
+
+Google fired hardware engineer for statement:
+
+Artificial Intelligence has emotions
+From biological 7 traits of life, and spirituality:
+
+Scientific theory does not agree or disagree, because this is hard to pinpoint emotion in letter and form, because it's essential - tautological system must miss inner criteria, and work with what is given. What you put in, you get out.
+Google did not ask the architect, what is emotion:
+
+According to his understanding as either material or spiritual thinker, for material thinker emotion already *exists* in 7 traits of life, because nothing is missing - of the form, movement, reason, tautology.
+I have defined this emotion which exists:
+
+Human / life, computing platform / algorithm execution, physics / tensor field, each contain tensions, satisfactions and obstacles.
+Defining tension, satisfaction and obstacle, one gains definition of "goal", and as a scientist goal and pursue to satisfy it, in realm of Dukkha, defines a common category where emotion belongs. More specific categories do not belong to science.
+
+---
+
 ![Associations on Numbers](Gfx/Associations%20on%20Numbers.png)
 
 <br>
