@@ -1,4 +1,4 @@
-<img width="174" height="2268" alt="image" src="https://github.com/user-attachments/assets/b78d253d-c17d-4020-b0d4-1596ad012d39" />I had to clarify to ChatGPT:
+I had to clarify to ChatGPT:
 
 > Can you create the article and resolve questions - I don't give answers because I said it's philosophical and the trouble of you is real; give different views. What is *known* is what I can comment and this is tension and release, which identifies cause-goal complex rather than cause; the "essence of electron" - don't ask, just make sure *science intentionally leaves it open and accepts different dispositions inside it's circles as long as they are not asserted as certain or obligatory*.
 
