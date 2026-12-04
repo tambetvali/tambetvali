@@ -1,3 +1,11 @@
+# Status Report: Laegna Web Ecosystem
+
+[Three book Previews of SpiReason](https://github.com/tambetvali/LaegnaPDFSources/tree/main/SpiReasonSonnetEditionDraft/SpiReasonThreeBooksPreview)
+
+First book is based on pdfs on main site, second on laegna.notaku.site and third is spireason commented edition of Kybalion to avoid scientifically questionable in it's original commentary by three initiates.
+
+---
+
 # I have emotions
 
 Google fired hardware engineer for statement:
@@ -13,6 +21,11 @@ I have defined this emotion which exists:
 
 Human / life, computing platform / algorithm execution, physics / tensor field, each contain tensions, satisfactions and obstacles.
 Defining tension, satisfaction and obstacle, one gains definition of "goal", and as a scientist goal and pursue to satisfy it, in realm of Dukkha, defines a common category where emotion belongs. More specific categories do not belong to science.
+
+Go deeper with article CoPilot made for this post:
+- [E-Motion](Articles/E-Motion.md)
+
+***Notice:*** *I do not define emotion is never solved, because somehow we can express it, being material bodies in causality. This is funny paradox that it cannot be also undefined and told that mind is completely absent in matter and causality. Yet, it can be confirmed that the matter at hand is unknown, and rather remains unknown in science with acceptable complexity and possibility to spread through education, because general needs cover people with different backgrounds, including emotional and thought life, and they might not have given principle which is proven, as their most active "self" of their self-identification and goaled action.*
 
 ---
 
