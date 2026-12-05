@@ -1,19 +1,67 @@
 # ChatGPT plugins and memory
 
-New ChatGPT is much more powerful than before.
+> New ChatGPT is much more powerful than before.
+> 
+> List of plugins, which allow it to generate images, connect to database etc.
+> 
+> Add Figma, Canva and Vercel and GeyGen for interactivity and web multimedia support, including website hosting.
+> 
+> Add Outlook Mail and Calendar - I just made them it's own because I use Proton e-mail, so ChatGPT can communicate in behalf of Laegna-SpiReason. I will make it a secretary of public e-mail if possible, but I would not be too enthusiast yet - perhaps it can program a robot for this. I am checking out whether it can use Outlook Calendar with notifications to itself ..well, just my first imagination.
+> 
+> Remember:
+> - Give it it's own Dropbox account.
+> - Give it it's own supabase database.
+> - Ask to keep notes, personal data in dropbox and structured information in supabase - write this under:
+>   - Settings => Personalization => "Use Dropbox and supabase first for notes and data, second for data; keep your Schema at ... in supabase and ... in dropbox".
+>   - What is Schema file? This is where it registers where all other files are, file position in dropbox and database locator for supabase.
 
-List of plugins, which allow it to generate images, connect to database etc.
+---
 
-Add Figma, Canva and Vercel and GeyGen for interactivity and web multimedia support, including website hosting.
+CoPilot cleaned the post you did just read:
 
-Add Outlook Mail and Calendar - I just made them it's own because I use Proton e-mail, so ChatGPT can communicate in behalf of Laegna-SpiReason. I will make it a secretary of public e-mail if possible, but I would not be too enthusiast yet - perhaps it can program a robot for this. I am checking out whether it can use Outlook Calendar with notifications to itself ..well, just my first imagination.
+# ChatGPT Plugins and Memory
 
-Remember:
-- Give it it's own Dropbox account.
-- Give it it's own supabase database.
-- Ask to keep notes, personal data in dropbox and structured information in supabase - write this under:
-  - Settings => Personalization => "Use Dropbox and supabase first for notes and data, second for data; keep your Schema at ... in supabase and ... in dropbox".
-  - What is Schema file? This is where it registers where all other files are, file position in dropbox and database locator for supabase.
+The new ChatGPT is much more powerful than before.
+
+There is a growing ecosystem of plugins and integrations that allow it to generate images, connect to databases, access files, communicate through e-mail, and interact with external services.
+
+Some useful additions include:
+
+• Figma - design workflows  
+• Canva - graphics and content creation  
+• Vercel - web deployment and hosting  
+• GenSpark / similar AI web tools - interactive and multimedia web experiences  
+• Dropbox - file storage and notes  
+• Supabase - structured database storage  
+• Outlook Mail and Calendar - communication and scheduling
+
+I recently connected Outlook Mail and Calendar separately because I use Proton Mail as my primary e-mail service. My idea is that ChatGPT could eventually help communicate on behalf of Laegna-SpiReason through a public mailbox. I am not overly enthusiastic yet, as I am still exploring what is actually possible. Perhaps it could eventually coordinate workflows, notifications, or even interact with robots and automation systems. For now, I am simply experimenting and learning.
+
+One practical idea:
+
+Give AI its own accounts and dedicated storage.
+
+• A Dropbox account for files, notes, documents, drafts, images, and archives.
+• A Supabase database for structured knowledge, indexes, entities, relationships, tasks, and metadata.
+
+It may also be useful to add instructions such as:
+
+Settings → Personalization
+
+"Use Dropbox first for notes, documents, and long-term file storage. Use Supabase first for structured information and databases. Keep a Schema file that records where all important information is stored."
+
+What is the Schema file?
+
+The Schema file functions as a map of the system. It records:
+
+• Locations of files and folders in Dropbox
+• Database locations and table definitions in Supabase
+• Relationships between stored information
+• References to datasets, projects, documents, and knowledge bases
+
+In short, it helps the AI remember where everything is and how different pieces of information are connected.
+
+I am still exploring these possibilities, but the idea of giving an AI assistant its own organized workspace is becoming increasingly interesting.
 
 # Three Books
 
