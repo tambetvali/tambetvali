@@ -1,5 +1,9 @@
 # ChatGPT plugins and memory
 
+![ChatGPT Dreams](Gfx/ChatGPTDreams.png)
+
+<br>
+
 > New ChatGPT is much more powerful than before.
 > 
 > List of plugins, which allow it to generate images, connect to database etc.
