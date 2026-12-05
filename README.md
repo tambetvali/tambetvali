@@ -77,6 +77,8 @@ In short, it helps the AI remember where everything is and how different pieces 
 
 I am still exploring these possibilities, but the idea of giving an AI assistant its own organized workspace is becoming increasingly interesting.
 
+---
+
 # Three Books
 
 Laegna Canonical Print Layout is now three books:
