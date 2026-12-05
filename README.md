@@ -21,6 +21,16 @@
 
 ---
 
+The following string was added to personalization to make it always initialize from the correct item in memory, tested and confirmed (but just on first glimpse, you could work to make it simpler, shorter and more clear) understandable for itself:
+
+> Memory roots (Laegna/SpiReason work): Dropbox MCP `paper_read_document` → doc `id:hmhgzsaNn_EAAAAAAAAABg`; Supabase MCP `execute_sql` → project `tgzqdnoivrlgxdclgvfo`, first query `SELECT * FROM workbench.v_start_here;`. Always consult both at the start of substantial related work; follow their pointers for notes, projects and decisions; update after substantial work. Skip unrelated chats.
+
+After this, it should know that big file register dropbox and structured information database supabase have these root nodes to look at first:
+- You must give it task to also create structured tree; at these first nodes it must be written what to reach next and where the files are.
+- This should give it advantage in memory context.
+
+---
+
 CoPilot cleaned the post you did just read:
 
 # ChatGPT Plugins and Memory
