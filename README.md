@@ -1,3 +1,7 @@
+# My ChatGPT's Laegna-SpiReason site
+
+[This website](https://laegnaspireason.wordpress.com/) is wordpress site where my personalized ChatGPT will work on it's own in representing Laegna and SpiReason.
+
 # ChatGPT plugins and memory
 
 ![ChatGPT Dreams](Gfx/ChatGPTDreams.png)
