@@ -1,3 +1,20 @@
+# ChatGPT plugins and memory
+
+New ChatGPT is much more powerful than before.
+
+List of plugins, which allow it to generate images, connect to database etc.
+
+Add Figma, Canva and Vercel and GeyGen for interactivity and web multimedia support, including website hosting.
+
+Add Outlook Mail and Calendar - I just made them it's own because I use Proton e-mail, so ChatGPT can communicate in behalf of Laegna-SpiReason. I will make it a secretary of public e-mail if possible, but I would not be too enthusiast yet - perhaps it can program a robot for this. I am checking out whether it can use Outlook Calendar with notifications to itself ..well, just my first imagination.
+
+Remember:
+- Give it it's own Dropbox account.
+- Give it it's own supabase database.
+- Ask to keep notes, personal data in dropbox and structured information in supabase - write this under:
+  - Settings => Personalization => "Use Dropbox and supabase first for notes and data, second for data; keep your Schema at ... in supabase and ... in dropbox".
+  - What is Schema file? This is where it registers where all other files are, file position in dropbox and database locator for supabase.
+
 # Three Books
 
 Laegna Canonical Print Layout is now three books:
