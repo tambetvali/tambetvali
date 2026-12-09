@@ -1,3 +1,11 @@
+![Walking Art CoPilot](TheMaterialMagic/WalkingArtCoPilot.png)
+
+See the [Gallery of Walking Art - GoWA](https://github.com/tambetvali/tambetvali/tree/main/TheMaterialMagic#walking-art-chat-gpt-still-moment-is-eternal-meditation-series)
+
+<br>
+
+---
+
 # Viking - The Material Magic
 
 I have this exercice:
