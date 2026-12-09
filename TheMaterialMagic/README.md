@@ -1,3 +1,21 @@
+# Source Code
+## CC.40 licence scientific-compatible tagged edition.
+
+Use my programming code for compilers, interpreters and in your wasted lifetime into debbuging, fixing or even understanding at first place;
+- use these AI tasks as work-around;
+  - Claude could actually tell you well, or CoPilot or ChatGPT, what you need to do;
+    - Each does their own part well -
+      - MS CoPilot is good at research;
+        - GitHub CoPilot is good at coding projects.
+      - MS CoPilot has weak external connections and montly limited time so sometimes you wait long after project;
+        - but it seems it has the AI inner ethics to
+          - finish before the credits run out; lovable.dev does the same but in bolt.new, sometimes you get it up after third day of "continue and check that the credit-runout did not break it"; lovable.dev now has straight "restore the work" button - these are best, free just enough to be practial iteration 1 of your work or multiple works - for me, just pay and extend so that you can use the processing, in idea level it's small-scoped but shows it's idea; lovable and bolt are *best automated code platforms which can search the web, look at your document collection, and automatically take care of everything from design to coding and writing.
+    - ChatGPT is good at chat and in-session implementations.
+
+***Actual AI task for generated images***, given to various AIs and waiting for even more processing power from you. Haha nothing I said 😄.
+
+---
+
 Task for image generator given what is below:
 
 > Create a cover image for my Markdown Writing, median of Fantasy, Medievial, Viking, Cossack and Buddha monk from Tibet to Japan, for all around the world - mix the style best-to-best, what I could be with every of my belief and experience.
