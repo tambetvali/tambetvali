@@ -1,3 +1,24 @@
+# Walking Art Chat GPT Still Moment Is Eternal Meditation Series
+
+![Walking Art CoPilot](WalkingArtCoPilot.png)
+
+***CoPilot's image is more like a Cover as I told him, to be put in the header.***
+
+## For Caesarian Empire - from the Mediterrian Blue Dark Pirate of the Undead race recognition ..haha
+##### can you follow which symbolic part is classic and serious deep thought of a Pirate of the Old - Ösel, where I'm born, and books of my grandfather are of a peaceful pirate, a famous one in back then but [now](https://www.youtube.com/watch?v=6qCAmw2kBxw) ..well that much about the pirates.
+
+This is ChatGPT and not just based on same image as the ones at [Tambet Väli - Laegna-SpiReason Profile Page](https://github.com/tambetvali/LaegnaDocumentation/tree/main/Appendix#tambet-v%C3%A4li); well but this much about the [gold](https://www.youtube.com/watch?v=0sNUdJdUuEo) is that do not ask gold from the dead: dark gothics is undead race, but I see this Sansara-Maya in my Spirit, this Dukkha-Karma in my Mind and Body; and Valhalla in the Heavens. It's all that is - so don't ask money from the dead :D Blues is the symbolic pirate, but also: this is for the [treasure hunters](https://www.youtube.com/watch?v=VJgQ5Jha7YU) and they want to know where the gold sleeps.
+
+![Walking Art Chat GPT Still Moment Is Eternal Meditation Series](WalkingArtChatGPTStillMomentIsEternalMeditationSeries.png)
+
+# Gemini simple version
+
+![Walking Art Gemini](WalkingArtGemini.jpeg)
+
+# Imagine Art is one-image-per-day access to advance model, for us today
+
+![Walking Art Imagine Art](WalkingArtImagineArt.png)
+
 # Source Code
 ## CC.40 licence scientific-compatible tagged edition.
 
