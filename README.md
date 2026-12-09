@@ -1,3 +1,16 @@
+# AI Trivia
+
+![LaegnaAITrivial](https://github.com/tambetvali/LaegnaAIBasics/blob/main/Trivial/Illustrations/CoPilotCoverInsideTheLab.png)
+
+[LaegnaAIBasics](https://github.com/tambetvali/LaegnaAIBasics/tree/main/Trivial) got a new section [Trivia](https://github.com/tambetvali/LaegnaAIBasics/tree/main/Trivial):
+- Several Laegna parts had Trivia before, which takes the whole repo into one chapter;
+  - LaegnaAIBasic is simple intro to most essential AI component, the perceptron - everything branches from ther;
+  - Trivia gives this in 4 simple components almost everybody could understand.
+
+---
+
+# The Walking Art
+
 ![Walking Art CoPilot](TheMaterialMagic/WalkingArtCoPilot.png)
 
 See the [Gallery of Walking Art - GoWA](https://github.com/tambetvali/tambetvali/tree/main/TheMaterialMagic#walking-art-chat-gpt-still-moment-is-eternal-meditation-series)
