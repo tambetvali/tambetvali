@@ -1,3 +1,15 @@
+# Ideas about movement
+
+Google is showing popups that they disable access to parts of my account if I do not register it with my phone:
+- Nonsense, it's temporary card and they did not right to make implications about this.
+- I lost previous account because I do not like phones and similar card got closed in 6 months; .
+  - ID recovery should use official services not such nonsense magic - google or whoever, is not able to restore my passport despite I have clear passport with photo.
+  - Government does not also provide satisfactory client service for passport accountants, which is delivery of over decade of stagnation and so many lost accounts.
+
+This is possible that I eventually check all the different passport services and whether I can move away from google; github two-step verification resolved through zero-totp which says it's secure, but from *beneficial* and *malicious* use, single phone number not random cards is trivially necessary like credit card and car for American Services as things one should make in homeland with their family.
+
+Thus I start to consider the account safety of my valuable information, and the crazy government with their constant leaks is not having the higher-order services to also avoid just shifting with the ground. I am lately a lot ESFJ, sensory extrovert, and these are disliked services. Nothing to do but the first step is to *have* it, second step is to *keep* it, and this is goal logic and ranked logic; cause logic or zeroeth-rank logic says the *thing to guarantee* is that *others don't get it*, because deductively you say no and to say yes is spiritual, psychological, and hardly able to see. Is the science really done that?
+
 # AI Trivia
 
 ![LaegnaAITrivial](https://github.com/tambetvali/LaegnaAIBasics/blob/main/Trivial/Illustrations/CoPilotCoverInsideTheLab.png)
