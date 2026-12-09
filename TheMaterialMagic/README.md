@@ -17,7 +17,8 @@ This is ChatGPT and not just based on same image as the ones at [Tambet Väli - 
 
 ![Walking Art Gemini](WalkingArtGemini.jpeg)
 
-# Imagine Art is one-image-per-day access to advance model, for us today
+# Imagine Art
+#### is one-image-per-day access to advanced model — for us today
 
 ![Walking Art Imagine Art](WalkingArtImagineArt.png)
 
