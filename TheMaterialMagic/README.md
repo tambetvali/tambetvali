@@ -4,6 +4,8 @@
 
 ***CoPilot's image is more like a Cover as I told him, to be put in the header.***
 
+This article is part of my [post](https://github.com/tambetvali/tambetvali#viking---the-material-magic) at my eternal home page - I am thinking deep what to do with old links when it gets long; rather I say it's then full - my images, logos, basic stories and links -; and I open *another* journey page inside the main repo and only keep updates on last 3 titles with summaries at main profile page - you can still track the changes and see the last objects of interest, leading to another wall with more random, long term conversation with my readers.
+
 ## For Caesarian Empire - from the Mediterrian Blue Dark Pirate of the Undead race recognition ..haha
 ##### can you follow which symbolic part is classic and serious deep thought of a Pirate of the Old - Ösel, where I'm born, and books of my grandfather are of a peaceful pirate, a famous one in back then but [now](https://www.youtube.com/watch?v=6qCAmw2kBxw) ..well that much about the pirates.
 
