@@ -1,3 +1,41 @@
+# Laegna Gambling
+
+### 👉 [Echoes of Becoming](https://mindscape-mystery-journey.lovable.app/)
+
+### 📜 All my lifetime I have wanted to develop a computer game.
+
+It has been:
+- As a child, I wrote some 1-week effort games, my family was building levels and playing the game; the most successful one had series of levels from each family member, 2D view from top and one had to run around, escape ghosts and collect items or open doors, more or less this altough I don't remember much.
+- Later, I have got this idea that score-based games which exist, especially which show blinking score, provide only numeric, comparable scores, competition business and war - or street fighting. I tried to remove score for competitive strategies, but none of those games remained in my mind - I analyzed and saw nothing in it.
+
+What is real development?
+- For an idea, we can instantly see how it resolves the issue.
+- From the basic idea, we can build up:
+  - What it necessarily has.
+  - What it does not have.
+  - How it works in complete.
+- If you cannot mathematically achieve ideal solutions based on idea, effort, your abilities and scope, you were probably doing something wrong:
+  - Either it's a random art collection and things you like to do;
+  - or it's nothing at all.
+
+##### 🔦 For each idea, I could invent implementations and things, but I did not get to track - this kind like I get with normal projects, that I have 20% done, I have to decide whether it's simple algorithm or with caches, indexes and some automation or simplicity; then *inside my scope and implementation or design style at least* I just go on, implement features, and get bugs or limitations if features do not exist.
+
+Now this game goes like this:
+- Get scoring better, test more realistic.
+- Let AI calculate questions.
+- It's a flow, from idea everything to the end is known and depends only on resources.
+
+This is what we actually call practical doing - the other thing is idea development, research and satisfaction analysis but not a game which should serve some specific purpose, and do it well - is it education, speed, balanced development of reactions, development of coordination, vision or 3D hearing - each of them could be in place. It's not "develop 300 characters and 30 clips and create an action game", rather like MoM which was specifically strategy game in specific realms, united under common ideal.
+
+I decided that horoscopes, psychological profiles and insights into reality provide similar *excitement, thrill, enthusiasm, or "competitive passion"*.
+
+#### Implementations
+
+### ⌖ [GitLab Laegna Gambling Project](https://gitlab.com/tambetvali/myersbriggsupdate/-/tree/main/Gambling?ref_type=heads) gives the explanation how calculation of Jungian personality types is potentially addictive and here is the actual insight into how the trivial implementation would feel, from Lovable.dev:
+- #### [Echoes of Becoming](https://mindscape-mystery-journey.lovable.app/) - the game name and content is invented by Lovable.dev using Laegna Gambling Project and some insights.
+
+---
+
 ![Google Account Disabled by Phone](Gfx/GoogleAccountDisabledByPhone.jpeg)
 
 <br>
@@ -10,7 +48,7 @@ Google is showing popups that they disable access to parts of my account if I do
   - ID recovery should use official services not such nonsense magic - google or whoever, is not able to restore my passport despite I have clear passport with photo.
   - Government does not also provide satisfactory client service for passport accountants, which is delivery of over decade of stagnation and so many lost accounts.
 
-This is possible that I eventually check all the different passport services and whether I can move away from google; github two-step verification resolved through zero-totp which says it's secure, but from *beneficial* and *malicious* use, single phone number not random cards is trivially necessary like credit card and car for American Services as things one should make in homeland with their family.
+### 🕵️ This is possible that I eventually check all the different passport services and whether I can move away from google; github two-step verification resolved through zero-totp which says it's secure, but from *beneficial* and *malicious* use, single phone number not random cards is trivially necessary like credit card and car for American Services as things one should make in homeland with their family.
 
 Thus I start to consider the account safety of my valuable information, and the crazy government with their constant leaks is not having the higher-order services to also avoid just shifting with the ground. I am lately a lot ESFJ, sensory extrovert, and these are disliked services. Nothing to do but the first step is to *have* it, second step is to *keep* it, and this is goal logic and ranked logic; cause logic or zeroeth-rank logic says the *thing to guarantee* is that *others don't get it*, because deductively you say no and to say yes is spiritual, psychological, and hardly able to see. Is the science really done that?
 
@@ -24,7 +62,7 @@ Thus I start to consider the account safety of my valuable information, and the 
 
 ![LaegnaAITrivial](https://github.com/tambetvali/LaegnaAIBasics/blob/main/Trivial/Illustrations/CoPilotCoverInsideTheLab.png)
 
-[LaegnaAIBasics](https://github.com/tambetvali/LaegnaAIBasics/tree/main/Trivial) got a new section [Trivia](https://github.com/tambetvali/LaegnaAIBasics/tree/main/Trivial):
+### 💡 [LaegnaAIBasics](https://github.com/tambetvali/LaegnaAIBasics/tree/main/Trivial) got a new section [Trivia](https://github.com/tambetvali/LaegnaAIBasics/tree/main/Trivial):
 - Several Laegna parts had Trivia before, which takes the whole repo into one chapter;
   - LaegnaAIBasic is simple intro to most essential AI component, the perceptron - everything branches from ther;
   - Trivia gives this in 4 simple components almost everybody could understand.
@@ -43,9 +81,9 @@ See the [Gallery of Walking Art - GoWA](https://github.com/tambetvali/tambetvali
 
 # Viking - The Material Magic
 
-I have this exercice:
+### 💡 I have this exercice:
 - For last 3 or already, soon, 4 years every day with most of my walks, and at least a few 10 minute walks, I do this exercise:
-  - I walk on street, looking backwards.
+  - ### 🏔️ I walk on street, looking backwards.
 
 I am normal Viking and when I was 40 I said:
 - All this mental telepathy, spiritual symbolic journeys, actual movies in cinema;
@@ -222,9 +260,9 @@ I am still exploring these possibilities, but the idea of giving an AI assistant
 # Three Books
 
 Laegna Canonical Print Layout is now three books:
-- [SpiReason](https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/SpiReasonThreeBooksPreview/SpiReason_First_Edition.pdf)
-- [SpiReason Studies](https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/Kybalion_Studies_CoPilot_Proto.pdf)
-- [SpiReason Edition of Kybalion](https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/ChatGPTKybalion/SpiReason-Kybalion-CoPilot.pdf) - early prototype by ChatGPT.
+- ### 📘 [SpiReason](https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/SpiReasonThreeBooksPreview/SpiReason_First_Edition.pdf)
+- ### 📙 [SpiReason Studies](https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/Kybalion_Studies_CoPilot_Proto.pdf)
+- ### 📔 [SpiReason Edition of Kybalion](https://github.com/tambetvali/LaegnaPDFSources/blob/main/SpiReasonSonnetEditionDraft/ChatGPTKybalion/SpiReason-Kybalion-CoPilot.pdf) - early prototype by ChatGPT.
 
 # Status Report: Laegna Web Ecosystem
 
