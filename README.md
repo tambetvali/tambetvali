@@ -1,6 +1,11 @@
 # Laegna Gambling
 
 ### 👉 [Echoes of Becoming](https://mindscape-mystery-journey.lovable.app/)
+- ##### 📑 [Prototype](https://api.cinevva.com/play/game-mx7roe8x-ie1r/v1/?ref=cf1b2cc4-480b-42f2-bddf-6d176d8f2480)
+- ##### 3 versions of test:
+  - #### [🚶 Test Easy](https://spireason.neocities.org/Social/personality-test-os-chatgpt);
+  - #### [🏃 Test Intermediate](https://type-test.hatchable.site/);
+  - #### [🚴 Test Long](https://ideavo-project-cmx60rdgy09oump07i7u04tos-ic1f35d5p.vercel.app/).
 
 ### 📜 All my lifetime I have wanted to develop a computer game.
 
