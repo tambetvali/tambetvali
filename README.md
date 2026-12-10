@@ -1,3 +1,7 @@
+![Echoes of Becoming](Gfx/EchoesOfBecoming.png)
+
+<br>
+
 # Laegna Gambling
 
 ### 👉 [Echoes of Becoming](https://mindscape-mystery-journey.lovable.app/)
