@@ -1,4 +1,4 @@
-# Laegna-SpiReason cooffee talk at it's main site
+# Laegna-SpiReason coffee talk at it's main site
 
 https://spireason.neocities.org/ - scroll down after the first title and navigation buttons; there is simplistic chat available now. It's not a full communication center, but a way to remove the lonelyness of users, and everyday visitors slowly get aquintained, seen each others "hellos" and door-openings.
 
