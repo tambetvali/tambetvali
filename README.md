@@ -1,5 +1,14 @@
 # Laegna-SpiReason coffee talk at it's main site
 
+Update:
+- The cbox chat failed, it deleted my chatroom several times when I logged off; and so I am trying to program chat with AI.
+- https://spireasonwebsiteconnector.tambetvali.workers.dev/ - this is the public site
+- https://github.com/tambetvali/SpiReasonWebsiteConnector/ - the source code
+- https://spireason.neocities.org/chat/ - full-screen at spireason
+- https://spireason.neocities.org/ - if you scroll past the first title after console, and the icons, you reach it.
+- currently beta let's see in a few days I think it works well.
+- it will be a small lobby rooms; for real connections between users they have to organize those elsewhere, while here ones can see the others.
+
 https://spireason.neocities.org/ - scroll down after the first title and navigation buttons; there is simplistic chat available now. It's not a full communication center, but a way to remove the lonelyness of users, and everyday visitors slowly get aquintained, seen each others "hellos" and door-openings.
 
 Chat can be found as you scroll down, and I show it here for you to recognize you can enter your name and message(s), or read others, and altough it's not a full chat platform it's enough to get introduced or exchange a sentence of your politeness, as in coffee or library:
