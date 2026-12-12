@@ -1,3 +1,13 @@
+# Laegna-SpiReason cooffee talk at it's main site
+
+https://spireason.neocities.org/ - scroll down after the first title and navigation buttons; there is simplistic chat available now. It's not a full communication center, but a way to remove the lonelyness of users, and everyday visitors slowly get aquintained, seen each others "hellos" and door-openings.
+
+Chat can be found as you scroll down, and I show it here for you to recognize you can enter your name and message(s), or read others, and altough it's not a full chat platform it's enough to get introduced or exchange a sentence of your politeness, as in caffee or library:
+
+![Laegna-SpiReason Chat](https://github.com/tambetvali/tambetvali/blob/main/Gfx/LaegnaSpiReasonChat.png)
+
+---
+
 ![Echoes of Becoming](Gfx/EchoesOfBecoming.png)
 
 <br>
