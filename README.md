@@ -1,5 +1,7 @@
 # Laegna-SpiReason coffee talk at it's main site
 
+***I made configuration options for those who want to clone the code and turn it to something else; or some other Laegna-SpiReason branch which just forked my github repos. This is possible by licence CC40 for scientific use. And mor my own later experimentation, for example mongodb database might offer more free space than those permanent objects directly in free web server. Telepahty or flow experience proof is whether I am exactly in 2000 free credits of AbacusAI mostly offline Bot.***
+
 Update:
 - The cbox chat failed, it deleted my chatroom several times when I logged off; and so I am trying to program chat with AI.
 - https://spireasonwebsiteconnector.tambetvali.workers.dev/ - this is the public site
