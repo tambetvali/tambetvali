@@ -1,3 +1,9 @@
+**Coffee talk at the website now seems to work:**
+
+![ChatRoom](Gfx/ChatRoom.png)
+
+---
+
 ![Coffee Talk](Gfx/CoffeeTalk.jpeg)
 
 <br>
@@ -21,9 +27,14 @@ It provides three tools:
 
 # Laegna-SpiReason coffee talk at it's main site
 
-***I made configuration options for those who want to clone the code and turn it to something else; or some other Laegna-SpiReason branch which just forked my github repos. This is possible by licence CC40 for scientific use. And mor my own later experimentation, for example mongodb database might offer more free space than those permanent objects directly in free web server. Telepahty or flow experience proof is whether I am exactly in 2000 free credits of AbacusAI mostly offline Bot.***
+**Coffee talk at the website now seems to work:**
+- ***I could log in.***
+- ***I could post example messages.***
+- *Claude could not commit but I gave it's patch and commets back to original author, AbacusAI Bot, which used 60 of last 80 credits of original 2000; exceptionally, it's free credits served well to lead me to **first public iteration**.*
 
-***Claude is going to fix it, but it gets new credits after each a few hours. It's yet the most uptimed free AI for such tasks: currently, login works again, Google Passport service needs phone number to set up so I removed the connectors and replaced with e-mail check with resend, a quite random e-mail service which uses it's own domain endings. Well it asks for some code and sets up your password; now there are a few bugs left from AbacusAI, which had 2000 credits, and Anthropic Claude (Sonnet) will fix it up.***
+Old: *I made configuration options for those who want to clone the code and turn it to something else; or some other Laegna-SpiReason branch which just forked my github repos. This is possible by licence CC40 for scientific use. And mor my own later experimentation, for example mongodb database might offer more free space than those permanent objects directly in free web server. Telepahty or flow experience proof is whether I am exactly in 2000 free credits of AbacusAI mostly offline Bot.*
+
+Old: *Claude is going to fix it, but it gets new credits after each a few hours. It's yet the most uptimed free AI for such tasks: currently, login works again, Google Passport service needs phone number to set up so I removed the connectors and replaced with e-mail check with resend, a quite random e-mail service which uses it's own domain endings. Well it asks for some code and sets up your password; now there are a few bugs left from AbacusAI, which had 2000 credits, and Anthropic Claude (Sonnet) will fix it up.*
 
 Update:
 - The cbox chat failed, it deleted my chatroom several times when I logged off; and so I am trying to program chat with AI.
