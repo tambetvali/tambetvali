@@ -1,3 +1,9 @@
+![Coffee Talk](Gfx/CoffeeTalk.jpeg)
+
+<br>
+
+---
+
 # LaegnaAI-MCP
 
 This is [fourth part](https://laegna-ai-extended-s-f03n.bolt.host/) in my [AI trilogy](https://spireason.neocities.org/Programming/chatdoc), where you get if you click "contribute" at spireason's main site, then AI 1 to 3, after each AI title, opens the same trilogy page; if you want to see it with four books included, thus click "AI 4", because I did not break the original trilogy cycle which contains, also, a certain harmony. Four appears differently in [Laegna AI Hooks and Bones](https://github.com/tambetvali/LaegnaAIHooksAndBones), which has Inference as fourth part as it's guidebook for basic setup.
