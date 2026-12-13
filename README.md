@@ -1,6 +1,23 @@
+# LaegnaAI-MCP
+
+This is [fourth part](https://laegna-ai-extended-s-f03n.bolt.host/) in my [AI trilogy](https://spireason.neocities.org/Programming/chatdoc), where you get if you click "contribute" at spireason's main site, then AI 1 to 3, after each AI title, opens the same trilogy page; if you want to see it with four books included, thus click "AI 4", because I did not break the original trilogy cycle which contains, also, a certain harmony. Four appears differently in [Laegna AI Hooks and Bones](https://github.com/tambetvali/LaegnaAIHooksAndBones), which has Inference as fourth part as it's guidebook for basic setup.
+
+It provides three tools:
+- [Graphical Interface](https://laegna-ai-extended-s-f03n.bolt.host/) to creation of small MCP in code
+  - [It's alternative](https://toolsmith-testbench.lovable.app/) is an alternative form without extensive advertisement of the series at left panel and it's content.
+- This is [Full Studio](https://ironwright.genvibe.app/), but you can only create a more advanced plugin initial structure; this works like a basic sceleton of MCP project which introduces you, your internet platform through public locators-uris, finally you could add more relations to your content and some examples are given.
+  - For example in long term, you would provide direct access to your websites parts in way that AI can natively access them, and understand what to expect and what to look for, like a human on your website.
+  - This was my intention as an example that you cannot save and you cannot make users. You can still look at it's initial, short task and give to AI - this particular AI actually asked whether I want user accounts, but I made the part which I could make reliable in terms that you generate initial directory structure, imports and basic data, as well as some experimental connectivity with your website (it has basically only ran in unit tests for some).
+
+*https://github.com/tambetvali/SpiReasonWebsiteConnector - this is the alpha version, altough I made it appear on the website. It does not let you chat and it does not have Hugging Face connector and bot, but it's chat worked before I added login, and now it's probably getting up in a few Claude sessions. For me it's more comfortable to work - Claude should be directly able to access the code repository like the initial bot, and it has complete documentation.*
+
+***Initially I am only interested in website chat and there will be many broken components like street fixing for long time, where anybody could commit ..when AI commits to code, redeployment runs automatically and it appears on spireason's main site as well as separate website; it also runs two mcp servers automatically, but I havent tested them against mcp clients. I run this in relaxed time.***
+
 # Laegna-SpiReason coffee talk at it's main site
 
 ***I made configuration options for those who want to clone the code and turn it to something else; or some other Laegna-SpiReason branch which just forked my github repos. This is possible by licence CC40 for scientific use. And mor my own later experimentation, for example mongodb database might offer more free space than those permanent objects directly in free web server. Telepahty or flow experience proof is whether I am exactly in 2000 free credits of AbacusAI mostly offline Bot.***
+
+***Claude is going to fix it, but it gets new credits after each a few hours. It's yet the most uptimed free AI for such tasks: currently, login works again, Google Passport service needs phone number to set up so I removed the connectors and replaced with e-mail check with resend, a quite random e-mail service which uses it's own domain endings. Well it asks for some code and sets up your password; now there are a few bugs left from AbacusAI, which had 2000 credits, and Anthropic Claude (Sonnet) will fix it up.***
 
 Update:
 - The cbox chat failed, it deleted my chatroom several times when I logged off; and so I am trying to program chat with AI.
