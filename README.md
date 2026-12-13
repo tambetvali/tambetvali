@@ -2,6 +2,8 @@
 
 *Found additional bias: altough messages appear as one is logged in, they won't be visible for other users or after refresh. Need to check actual db connectivity and whether they also get sent.*
 
+*I guess that it's because "only selected messages" is on, but there is no AI to choose any messages. It must be possible to switch it off, and make sure initial view with selected messages always contains messages from all users lately, with most significant last, but one can open main view. Because the statistics still shows all my 7 messages.*
+
 ![ChatRoom](Gfx/ChatRoom.png)
 
 ---
