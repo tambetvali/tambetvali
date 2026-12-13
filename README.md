@@ -1,5 +1,7 @@
 **Coffee talk at the website now seems to work:**
 
+*Found additional bias: altough messages appear as one is logged in, they won't be visible for other users or after refresh. Need to check actual db connectivity and whether they also get sent.*
+
 ![ChatRoom](Gfx/ChatRoom.png)
 
 ---
