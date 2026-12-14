@@ -24,7 +24,7 @@ Laegna Coffee will be name of one chatroom; SpiReason's coffee will be name of a
 
 Later, I plan to implement rating system which is based on user's own ratings, and takes ratings from interesting, trusted or verified others if not conflicting theirs, also from those who have no negative labels but only if heavily resembling theirs; finally avoiding taking suggestions and warnings from users which are marked "boring", and more seriously from those marked "suspected" (this can always appear as visible label with message or user); if user is marked "malicious" by negated users, there is warning and this can be commented with "Yes" or "No"; if user is marked malicious by power users, it appears in spam and if it is so by administrators - they must be safe it disappears; moderator bot is an administrator but not using those rights unless the case seems serious, and because it's coffee talk page it's triggered easily - you have to find another quiet and human-moderated page if you want to discuss very complex topics which need advocance; if OpenAI or Hugging Face moderation bots have user feedback or aftertalk, this will be relayed, but mostly it will be standard interface and censorship level marked "safe", altough not much beyond; which might be annoying for some topics in such chat, where messages could randomly disappear, users get banned; if it can ban initially using time criterion, I enable this - well this is up to particular tools and their standards, which each reason themselves as full legal and entertainment qualities, where the coffee chat is not much more.
 
-[CoPilot on this post]()
+[CoPilot on this post](https://github.com/tambetvali/SpiReasonWebsiteConnector/blob/main/user/copilot-MANIFEST.md)
 
 ---
 
