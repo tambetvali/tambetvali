@@ -1,5 +1,7 @@
 # Coffee Talk
 
+***Temporary shoutbox is right now enabled at SpiReason until the main chat gets ready; enjoy your coffee talk or discuss the implementation of the main chat.***
+
 ![Coffee Talk](Gfx/CoffeeTalk.png)
 
 *Well on AI image that "built with Laegna and SpiReason is rather the case about it's later calculators and other components which allow to do laegna math - it's built by AbacusAI with it's 2000 credits, and now continued by Claude to remove the essential bugs and make it work*.
