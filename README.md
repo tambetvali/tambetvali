@@ -1,4 +1,8 @@
+# Coffee Talk
+
 ![Coffee Talk](Gfx/CoffeeTalk.png)
+
+*Well on AI image that "built with Laegna and SpiReason is rather the case about it's later calculators and other components which allow to do laegna math - it's built by AbacusAI with it's 2000 credits, and now continued by Claude to remove the essential bugs and make it work*.
 
 **Coffee talk at the website now seems to work:**
 
