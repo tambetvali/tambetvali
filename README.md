@@ -158,6 +158,10 @@ The Buddhist is free:
 
 # Let Be Free - Be Free 2
 
+![Let Be Free](Gfx/LetBeFree.jpeg)
+
+<br>
+
 Once you are yourself - take the freedom in now, into your life, through those you trust in, but check, or trust not, but live easily with:
 - Just standing on your own;
   - criminals pass, try, and fail;
