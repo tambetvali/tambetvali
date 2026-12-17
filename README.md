@@ -1,6 +1,6 @@
 # Coffee Talk
 
-***Temporary chat is now removed, and SpiReason chat is 60% of viewport height instead of 40% which did hide the chat itself too much.***
+***Temporary chat is now removed, and [SpiReason chat](https://spireason.neocities.org/chat/) is 60% of viewport height instead of 40% [on the main site](https://spireason.neocities.org/#chat) which did hide the chat itself too much.***
 
 *You can see small visual bugs, which will be gone after next simple iterations with new Claude credits after 4:10. Yet, you can already tell it, and what you already told will not overlap with image after this time. This chat is the main function, other functions are still demos.*
 
