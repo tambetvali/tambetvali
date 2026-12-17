@@ -1,3 +1,38 @@
+# Common Politeness
+
+They say girls come and go. People come and go. Your favourites and stars just come and go, if they talk more than 5 minutes and a signature at all.
+
+You come and go:
+- Observing yourself carefully, you come and go.
+
+In Buddhist world:
+- Coming and going is free.
+- You become not addict, not taking as granted:
+  - You let come and go for free.
+  - You are prepared, not based on your destiny and faith on another person:
+    - You are not addict.
+    - You set up the goals based on yourself;
+      - and what you let happen - on others;
+        - or what you won't - but Buddhist is calm, flowing, and:
+          - keeping the real thing up when there are little clashes; keeping and maintaining, getting back in iron - all their Calm.
+
+In this philosophy:
+- What needs to be trusted in being around, you get that trust;
+- What needs to be trusted in not yours, you get this one as well.
+- And what leaves, was never meant to come - what comes, wasn't meant to leave:
+  - So, calm mind keeps the distant time free of double;
+  - and the close times free of addiction.
+  - Being up to changes, faith and destinies together or apart;
+    - letting the life tell, letting the life change it's mind - as it's constantly doing.
+
+This is Buddhist, Daoist: and a walking Goth or Viking standing on their own and never asking:
+- Especially, as years and experiences come;
+  - yet receiving gracefully from one's friends;
+    - once they are made sure to know what for, why - and how to keep this fortune growing;
+      - as if it's not - it's what does not serve you, you leave.
+
+Thus spoke the masters.
+
 # Coffee Talk
 
 ***Temporary chat is now removed, and [SpiReason chat](https://spireason.neocities.org/chat/) is 60% of viewport height instead of 40% [on the main site](https://spireason.neocities.org/#chat) which did hide the chat itself too much.***
