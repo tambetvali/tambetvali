@@ -39,6 +39,16 @@ This is Buddhist, Daoist: and a walking Goth or Viking standing on their own and
 
 Thus spoke the masters.
 
+---
+
+## Read on:
+
+- ### [Be Free!](https://github.com/tambetvali/SpiZenTao/blob/main/Notes/Be%20Free.md)
+
+  - ##### [Copy of this post](https://github.com/tambetvali/SpiZenTao/blob/main/SpiBody2/Be%20Free.md)
+
+---
+
 # Coffee Talk
 
 ***Temporary chat is now removed, and [SpiReason chat](https://spireason.neocities.org/chat/) is 60% of viewport height instead of 40% [on the main site](https://spireason.neocities.org/#chat) which did hide the chat itself too much.***
