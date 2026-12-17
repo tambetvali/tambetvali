@@ -43,11 +43,130 @@ Thus spoke the masters.
 
 ---
 
+Many people project their psychology upon others (C.G.Jung - on Projection, [Chapter XI](https://archive.org/details/psychological_types)).
+
+Once I told a woman that we, where I belong, are going to live in our new society;
+- She told about people fighting as rebels;
+  - I said we can live it on our own.
+    - She said: you cannot do this without violence against us, trust me.
+
+People say:
+- We live in society, and all people are like this - projecting their shadows on you;
+  - collapsing you that you "lie" if you do not accumulate vision of similarities of shadows in you, in all their uncuredness;
+- Projecting their shadows on rich, powerful, sexi;
+  - they tell how in their visible world people get power, and they say it's all about projections of their crimes upon the best;
+  - they tell it's strategical - then they punish you as they punish at left, for all, by chance;
+    - they think it's lifting up.
+    - it's falling down:
+      - only this Trust in Freedom will survive;
+      - the ones who fix their old good medievial, they fall;
+        - even if it's the only chance, even if they have no hope to find out it's otherwise -
+          - believe it's only because they did not try.
+      - I found the good habits:
+        - Good habits in love life - they are practical for your love,
+          - and your eternal love.
+        - Good habits in peace, trade, war, and trust, and lifelongness:
+          - as you practice, they are good in end calculation, not irrational things others expect;
+            - it's karmic, or it's God - but it works. It's thermodynamic principle.
+              - Life is in Thermosis - in containment and accumulation, acceleration of energy.
+- Projecting ther non-let-go:
+  - You don't know whether it's love:
+    - they tell you will make issues;
+  - You don't know whether it's friendship:
+    - they say issues are always.
+  - You don't know whether you leave, or stay:
+    - they say unconsciousness is dangerous.
+
+Buddhist is free:
+- If you project:
+  - crime on innocent,
+  - fault on others,
+  - things you self have;
+    - you lost any chance of fortune;
+      - your fall does not come by betrayal -
+        - but all the unleft chance coming from not doing if it's not there;
+          - because the fortune is not getting all the criminals away, and fighting out of dangers - it's the short turn go;
+            - the long turn is taking in what you deserve, what is up to, and what remains;
+              - taking each wound of betrayal as basin for your mental-physical muscle.
+
+---
+
+ChatGPT rich text edition of the same:
+
+Many people project their own psychology onto others (C. G. Jung, *On Projection*, [Chapter XI](https://archive.org/details/psychological_types)).
+
+Once, I told a woman that we, where I belong, are going to live in our new society.
+
+- She spoke of people fighting as rebels.
+  - I said that we could live it on our own.
+    - She replied: "You cannot do this without violence against us. Trust me."
+
+People say:
+
+- We live in a society where everyone is like this—projecting their shadows onto you.
+  - They reduce you to someone who "lies" if you do not accumulate a vision of similarities between the shadows within you and those in others, in all their uncuredness.
+- They project their shadows onto the rich, the powerful, and the sexy.
+  - They tell stories about how people gain power in their visible world, claiming that it is all about projecting their own crimes onto the best among us.
+  - They call it strategic—and then punish you as they punish those on the left: indiscriminately, as though everyone were guilty.
+    - They think they are rising.
+    - But they are falling:
+      - Only this **Trust in Freedom** will survive.
+      - Those who cling to their old, supposedly good medieval ways will fall.
+        - Even if this seems to be their only chance, even if they have no hope of discovering that things could be otherwise—
+          - believe that this is only because they have not tried.
+
+- I have discovered good habits:
+  - **Good habits in love life**—they are practical for your love,
+    - and for your eternal love.
+  - **Good habits in peace, trade, war, trust, and lifelong commitment:**
+    - As you practise them, they prove good in the final calculation—not the irrational things others expect.
+      - It is karma, or perhaps God—but it works. It is a thermodynamic principle.
+        - **Life is in Thermosis**—in containment and accumulation, in the acceleration of energy.
+
+- They project their inability to let go:
+  - You do not know whether it is love:
+    - They tell you that you will create problems.
+  - You do not know whether it is friendship:
+    - They say that problems are inevitable.
+  - You do not know whether you should leave or stay:
+    - They say that unconsciousness is dangerous.
+
+## The Freedom of the Buddhist
+
+The Buddhist is free:
+
+- If you project:
+  - crime onto the innocent,
+  - fault onto others,
+  - or things that you yourself possess;
+    - you lose every chance of fortune.
+      - Your downfall does not come through betrayal,
+        - but through all the unclaimed possibilities that remain when you fail to act, even when the opportunity is there.
+          - Because fortune is not about getting rid of all criminals or fighting your way out of every danger. That is the short turn.
+            - The long turn is about taking in what you deserve, what is yours to carry, and what remains.
+              - **Take each wound of betrayal as a basin for building your mental and physical strength.**
+
+---
+
 ## Read on:
 
 - ### [Be Free!](https://github.com/tambetvali/SpiZenTao/blob/main/Notes/Be%20Free.md)
 
   - ##### [Copy of this post](https://github.com/tambetvali/SpiZenTao/blob/main/SpiBody2/Be%20Free.md)
+
+---
+
+# Let Be Free - Be Free 2
+
+Once you are yourself - take the freedom in now, into your life, through those you trust in, but check, or trust not, but live easily with:
+- Just standing on your own;
+  - criminals pass, try, and fail;
+    - but you make the trials and you find out the good!
+      - it not where failure ends (introvert intuitive, child getting over), like just being free;
+        - it's where the fortune begins (extravert sensory, adult getting in).
+
+[And Let Be Free](https://github.com/tambetvali/SpiZenTao/blob/main/Notes/Let%20Be%20Free%20-%20and%20Fair,%20Wise,%20Intelligent.md)
+- Circulate the Turing-liars-berbers paradox, about where the nonsense of bad ration would not rise above it's *shortcut head*, into the *promiscuous reality*.
 
 ---
 
