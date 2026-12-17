@@ -4,7 +4,12 @@
 
 *You can see small visual bugs, which will be gone after next simple iterations with new Claude credits after 4:10. Yet, you can already tell it, and what you already told will not overlap with image after this time. This chat is the main function, other functions are still demos.*
 
-![Screenshot Proof](Screenshot%202026-12-17%20113531.png)
+![Screenshot Proof](Gfx/Screenshot%202026-12-17%20113531.png)
+
+[Stats](https://neocities.org/site/spireason/) of the Home Site gives record day of main site - the visiting card, mostly -, but if you click "Hosted by Neocities", you see just the number of total visitations, nothing else can be set visible on free account for all the users:
+
+![Site stats](Gfx/Screenshot%202026-12-17%20114315.png)
+
 
 <br>
 
