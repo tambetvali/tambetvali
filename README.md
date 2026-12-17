@@ -1,6 +1,12 @@
 # Coffee Talk
 
-***Temporary shoutbox is right now enabled at SpiReason until the main chat gets ready; enjoy your coffee talk or discuss the implementation of the main chat.***
+***Temporary chat is now removed, and SpiReason chat is 60% of viewport height instead of 40% which did hide the chat itself too much.***
+
+*You can see small visual bugs, which will be gone after next simple iterations with new Claude credits after 4:10. Yet, you can already tell it, and what you already told will not overlap with image after this time. This chat is the main function, other functions are still demos.*
+
+![Screenshot Proof](Screenshot%202026-12-17%20113531.png)
+
+<br>
 
 ![Coffee Talk](Gfx/CoffeeTalk.png)
 
