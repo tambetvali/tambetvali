@@ -2,6 +2,8 @@
 
 ![Be Free!](Gfx/Be%20Free.png)
 
+***Strength keeps it together - and apart.***
+
 <br>
 
 ---
