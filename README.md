@@ -2,7 +2,7 @@
 
 ![Be Free!](Gfx/Be%20Free.png)
 
-***Strength keeps it together - and apart.***
+***Strength keeps it together - and apart. Force keeps it in flow.***
 
 <br>
 
