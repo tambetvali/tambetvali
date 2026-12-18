@@ -3,6 +3,10 @@
 ***First alphabetic (alpha / beta) version is born as the most critical functions of Chat are enabled, and all the first-place visual bugs are removed.***
 - *Chat* **v. 0.0.0.1** *!*
 
+This is the moderation system based on LaeChing:
+- [LaeChing moderation ranks.](https://spireason.neocities.org/chat/laeching)
+- I don't care if some do not exactly match the real life.
+
 ![Screenshot Proof](Gfx/Screenshot%202026-12-18%20115010.png)
 
 [Stats](https://neocities.org/site/spireason/) of the Home Site gives record day of main site - the visiting card, mostly -, but if you click "Hosted by Neocities", you see just the number of total visitations, nothing else can be set visible on free account for all the users:
