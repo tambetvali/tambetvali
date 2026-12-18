@@ -1,3 +1,106 @@
+# Coffee Talk
+
+***First alphabetic (alpha / beta) version is born as the most critical functions of Chat are enabled, and all the first-place visual bugs are removed.***
+- *Chat* **v. 0.0.0.1** *!*
+
+![Screenshot Proof](Gfx/Screenshot%202026-12-18%20115010.png)
+
+[Stats](https://neocities.org/site/spireason/) of the Home Site gives record day of main site - the visiting card, mostly -, but if you click "Hosted by Neocities", you see just the number of total visitations, nothing else can be set visible on free account for all the users:
+
+![Site stats](Gfx/Screenshot%202026-12-17%20114315.png)
+
+
+<br>
+
+![Coffee Talk](Gfx/CoffeeTalk.png)
+
+***The following is the plan of final chatroom, where demo version and alternative reduced chat to discuss it and other things exist. This message will be removed from the post as I now want to give life to old posts, move their longer parts to separate chapters but keep the title links here permanent. After, everyday discussion goes on in special threads, while the main tambetvali page contains more and more complressed information and links to latest entries elsewhere, without their own links here. TODO: /*REMOVE*/***
+
+Laegna Coffee will be name of one chatroom; SpiReason's coffee will be name of another; LaeRoboCoffee will be third; Laegna Cosmos the fourth room:
+- Every room can be enabled or disable with checkbox on main panel
+  - User chat occurs at https://spireason.neocities.org/ main site, https://spireason.neocities.org/chat for special chat in the same room, or separate page which can be opened from main chatroom. In each case, I try to keep the same login-logout session.
+  - TODO: /*REMOVE*/ Currently all features exist, but in demo mode where they have to be enabled, bug-fixed and finished one by one.
+  - TODO: /*REMOVE*/ The first initial fix will enable chatting, then chatting features like rich text, user's thumbnail, username and linking to other users will be enabled; later, user could also turn their messages to threads.
+  - Users can open chatrooms - this is planned that they either use <username>/<sessionname>, in which case they moderate, or <sessionname>, in which case the channel is necessarily public. In public case, the bot can set main and subtitle; in each case, if user does not set title, or if it expires by reasoning of bot, the bot can change color of title of chat and rename it; chat has code, name, and title - code is it's url such as <sessionname> and it's unique; name is string of normal letters such as up to 32 letters, which can be changed and overlap with other channel names, so if they are searched, multiple channels can appear with their additional data to be chosen from. Main bot keeps moderation in these channels, and less strict but capable moderation in private threads, in extreme cases able to comment them to moderator or in main thread, but only if the moderator bot has such proper reasoning. Yet, while in main channels moderators change the subject so only the code name is finally by which users choose the topic, for example "laegna_topics_only" would be moderated for laegna topics only, but multiple users can open the same channel - in later versions, bot would summarize their descriptions into one description for multi-scoped users.
+    - This is encouraged to rather have coffee talk and small argumentations about Laegna, SpiReason, SpiBody or anything on web or in your thoughts in Laegna Ecosystem and especially, CC40-compatible, GNU-compatible, or other invariant open source licence. I think I also enable setting licence for users and messages, by which they can make their content as "propriate", being warned that it's publicly available if it is, or that we are not exact safety for their private ideas and their circulation over non-secure channels and possibly open networks; otherwise they have Laegna's own Licence available first, and other public licences - if it's possible the list would be similar to GitHub's selection, but with difference that each licence is chosen for science-compatible version. This might show lock or open source sign, or for example pirate sign if you want "no licence at all", altough this might not mean much under laws - your copyright is protected, and your patent is kind of free after you publish it anywhere, because you have some safety minimum and others might be able to implement it based on public documents. Something along the lines goes to warnings: to pirates, that some laws still hold ("Pirate" simply means *others* can take their documents and use them commercially or scientifically based on gut feelings rather than laws; to Proprietary it's sure that even the Pirates cannot take it; and for Open Source, the general interest is basin for the licence and people generally do their court things on their own, based on local laws, licence and their own troubles I can not even estimate; this was CoPilot suggested compatible Open Source licence, preferrably CC because it has short labels.
+  - User can Click on SpiReason or Laegna, or Laegna Cosmos.
+    - In each case the messages will be rearranged so that the checked ones are last;
+      - in later versions this is a fractal upwards, which ends with links to archives, first in days or weeks, then months, then years which open the sublist of months. I develop algorithm plans for the AI.
+    - Laegna Cosmos takes it all together - SpiReason, Laegna, SpiBody, but not LaegnaAI.
+  - User can enable or disable robot chat - robots answer freely in each channel, and robot content in this channel is then visible.
+    - Robot managers messages, such as OpenAI or free Hugging Face bot I would like to find with nice Open Source package - but we might involve more bot back-ups later, showing it working on different levels of law, applicability, interest etc.
+    - Also, Measure Bots will be visible, which measure it all statistically and share their ratings in 6 bits.
+      - Measure bots are embodyments of statistical tools, which can mark things as interesting / boring, trusted / suspected, verified / malicious - hard criteria of more serious bots could be enforced, while soft criteria can be disabled but by default: user has marked bot as "trusted" and "verified" if not "interesting" as well, while bad labels are disabled or turned off for the standard bot as it's legally and by it's common interest some of the safest automated standard systems available and cannot be questioned within this implementation tools. Bot could still be marked "boring" if it's advertising boring things, in which case it can only enforce a few for given time amount, or has to compress several to one to be highlighted at bottom of conversation - this could be extremely annoying so user could mark it as "read" after each 10 minutes of so, which is *slightly less annoying*.
+
+Later, I plan to implement rating system which is based on user's own ratings, and takes ratings from interesting, trusted or verified others if not conflicting theirs, also from those who have no negative labels but only if heavily resembling theirs; finally avoiding taking suggestions and warnings from users which are marked "boring", and more seriously from those marked "suspected" (this can always appear as visible label with message or user); if user is marked "malicious" by negated users, there is warning and this can be commented with "Yes" or "No"; if user is marked malicious by power users, it appears in spam and if it is so by administrators - they must be safe it disappears; moderator bot is an administrator but not using those rights unless the case seems serious, and because it's coffee talk page it's triggered easily - you have to find another quiet and human-moderated page if you want to discuss very complex topics which need advocance; if OpenAI or Hugging Face moderation bots have user feedback or aftertalk, this will be relayed, but mostly it will be standard interface and censorship level marked "safe", altough not much beyond; which might be annoying for some topics in such chat, where messages could randomly disappear, users get banned; if it can ban initially using time criterion, I enable this - well this is up to particular tools and their standards, which each reason themselves as full legal and entertainment qualities, where the coffee chat is not much more.
+
+- [CoPilot on this post](https://github.com/tambetvali/SpiReasonWebsiteConnector/blob/main/user/copilot-MANIFEST.md)
+
+- [CoPilot more over Web-Based Coffee Houses](https://github.com/tambetvali/SpiReasonWebsiteConnector/blob/main/user/meandcopilot-MCP.md)
+
+---
+
+*Well on AI image that "built with Laegna and SpiReason is rather the case about it's later calculators and other components which allow to do laegna math - it's built by AbacusAI with it's 2000 credits, and now continued by Claude to remove the essential bugs and make it work*.
+
+**Coffee talk at the website now seems to work:**
+
+*Found additional bias: altough messages appear as one is logged in, they won't be visible for other users or after refresh. Need to check actual db connectivity and whether they also get sent.*
+
+*I guess that it's because "only selected messages" is on, but there is no AI to choose any messages. It must be possible to switch it off, and make sure initial view with selected messages always contains messages from all users lately, with most significant last, but one can open main view. Because the statistics still shows all my 7 messages.*
+
+![ChatRoom](Gfx/ChatRoom.png)
+
+---
+
+![Coffee Talk](Gfx/CoffeeTalk.jpeg)
+
+<br>
+
+---
+
+# LaegnaAI-MCP
+
+This is [fourth part](https://laegna-ai-extended-s-f03n.bolt.host/) in my [AI trilogy](https://spireason.neocities.org/Programming/chatdoc), where you get if you click "contribute" at spireason's main site, then AI 1 to 3, after each AI title, opens the same trilogy page; if you want to see it with four books included, thus click "AI 4", because I did not break the original trilogy cycle which contains, also, a certain harmony. Four appears differently in [Laegna AI Hooks and Bones](https://github.com/tambetvali/LaegnaAIHooksAndBones), which has Inference as fourth part as it's guidebook for basic setup.
+
+It provides three tools:
+- [Graphical Interface](https://laegna-ai-extended-s-f03n.bolt.host/) to creation of small MCP in code
+  - [It's alternative](https://toolsmith-testbench.lovable.app/) is an alternative form without extensive advertisement of the series at left panel and it's content.
+- This is [Full Studio](https://ironwright.genvibe.app/), but you can only create a more advanced plugin initial structure; this works like a basic sceleton of MCP project which introduces you, your internet platform through public locators-uris, finally you could add more relations to your content and some examples are given.
+  - For example in long term, you would provide direct access to your websites parts in way that AI can natively access them, and understand what to expect and what to look for, like a human on your website.
+  - This was my intention as an example that you cannot save and you cannot make users. You can still look at it's initial, short task and give to AI - this particular AI actually asked whether I want user accounts, but I made the part which I could make reliable in terms that you generate initial directory structure, imports and basic data, as well as some experimental connectivity with your website (it has basically only ran in unit tests for some).
+
+*https://github.com/tambetvali/SpiReasonWebsiteConnector - this is the alpha version, altough I made it appear on the website. It does not let you chat and it does not have Hugging Face connector and bot, but it's chat worked before I added login, and now it's probably getting up in a few Claude sessions. For me it's more comfortable to work - Claude should be directly able to access the code repository like the initial bot, and it has complete documentation.*
+
+***Initially I am only interested in website chat and there will be many broken components like street fixing for long time, where anybody could commit ..when AI commits to code, redeployment runs automatically and it appears on spireason's main site as well as separate website; it also runs two mcp servers automatically, but I havent tested them against mcp clients. I run this in relaxed time.***
+
+# Laegna-SpiReason coffee talk at it's main site
+
+**Coffee talk at the website now seems to work:**
+- ***I could log in.***
+- ***I could post example messages.***
+- *Claude could not commit but I gave it's patch and commets back to original author, AbacusAI Bot, which used 60 of last 80 credits of original 2000; exceptionally, it's free credits served well to lead me to **first public iteration**.*
+
+Old: *I made configuration options for those who want to clone the code and turn it to something else; or some other Laegna-SpiReason branch which just forked my github repos. This is possible by licence CC40 for scientific use. And mor my own later experimentation, for example mongodb database might offer more free space than those permanent objects directly in free web server. Telepahty or flow experience proof is whether I am exactly in 2000 free credits of AbacusAI mostly offline Bot.*
+
+Old: *Claude is going to fix it, but it gets new credits after each a few hours. It's yet the most uptimed free AI for such tasks: currently, login works again, Google Passport service needs phone number to set up so I removed the connectors and replaced with e-mail check with resend, a quite random e-mail service which uses it's own domain endings. Well it asks for some code and sets up your password; now there are a few bugs left from AbacusAI, which had 2000 credits, and Anthropic Claude (Sonnet) will fix it up.*
+
+Update:
+- The cbox chat failed, it deleted my chatroom several times when I logged off; and so I am trying to program chat with AI.
+- https://spireasonwebsiteconnector.tambetvali.workers.dev/ - this is the public site
+- https://github.com/tambetvali/SpiReasonWebsiteConnector/ - the source code
+- https://spireason.neocities.org/chat/ - full-screen at spireason
+- https://spireason.neocities.org/ - if you scroll past the first title after console, and the icons, you reach it.
+- currently beta let's see in a few days I think it works well.
+- it will be a small lobby rooms; for real connections between users they have to organize those elsewhere, while here ones can see the others.
+
+https://spireason.neocities.org/ - scroll down after the first title and navigation buttons; there is simplistic chat available now. It's not a full communication center, but a way to remove the lonelyness of users, and everyday visitors slowly get aquintained, seen each others "hellos" and door-openings.
+
+Chat can be found as you scroll down, and I show it here for you to recognize you can enter your name and message(s), or read others, and altough it's not a full chat platform it's enough to get introduced or exchange a sentence of your politeness, as in coffee or library:
+
+![Laegna-SpiReason Chat](https://github.com/tambetvali/tambetvali/blob/main/Gfx/LaegnaSpiReasonChat.png)
+
+---
+
 # Common Politeness
 
 ![Be Free!](Gfx/Be%20Free.png)
@@ -171,110 +274,6 @@ Once you are yourself - take the freedom in now, into your life, through those y
 
 [And Let Be Free](https://github.com/tambetvali/SpiZenTao/blob/main/Notes/Let%20Be%20Free%20-%20and%20Fair,%20Wise,%20Intelligent.md)
 - Circulate the Turing-liars-berbers paradox, about where the nonsense of bad ration would not rise above it's *shortcut head*, into the *promiscuous reality*.
-
----
-
-# Coffee Talk
-
-***Temporary chat is now removed, and [SpiReason chat](https://spireason.neocities.org/chat/) is 60% of viewport height instead of 40% [on the main site](https://spireason.neocities.org/#chat) which did hide the chat itself too much.***
-
-*You can see small visual bugs, which will be gone after next simple iterations with new Claude credits after 4:10. Yet, you can already tell it, and what you already told will not overlap with image after this time. This chat is the main function, other functions are still demos.*
-
-![Screenshot Proof](Gfx/Screenshot%202026-12-17%20113531.png)
-
-[Stats](https://neocities.org/site/spireason/) of the Home Site gives record day of main site - the visiting card, mostly -, but if you click "Hosted by Neocities", you see just the number of total visitations, nothing else can be set visible on free account for all the users:
-
-![Site stats](Gfx/Screenshot%202026-12-17%20114315.png)
-
-
-<br>
-
-![Coffee Talk](Gfx/CoffeeTalk.png)
-
-***The following is the plan of final chatroom, where demo version and alternative reduced chat to discuss it and other things exist. This message will be removed from the post as I now want to give life to old posts, move their longer parts to separate chapters but keep the title links here permanent. After, everyday discussion goes on in special threads, while the main tambetvali page contains more and more complressed information and links to latest entries elsewhere, without their own links here. TODO: /*REMOVE*/***
-
-Laegna Coffee will be name of one chatroom; SpiReason's coffee will be name of another; LaeRoboCoffee will be third; Laegna Cosmos the fourth room:
-- Every room can be enabled or disable with checkbox on main panel
-  - User chat occurs at https://spireason.neocities.org/ main site, https://spireason.neocities.org/chat for special chat in the same room, or separate page which can be opened from main chatroom. In each case, I try to keep the same login-logout session.
-  - TODO: /*REMOVE*/ Currently all features exist, but in demo mode where they have to be enabled, bug-fixed and finished one by one.
-  - TODO: /*REMOVE*/ The first initial fix will enable chatting, then chatting features like rich text, user's thumbnail, username and linking to other users will be enabled; later, user could also turn their messages to threads.
-  - Users can open chatrooms - this is planned that they either use <username>/<sessionname>, in which case they moderate, or <sessionname>, in which case the channel is necessarily public. In public case, the bot can set main and subtitle; in each case, if user does not set title, or if it expires by reasoning of bot, the bot can change color of title of chat and rename it; chat has code, name, and title - code is it's url such as <sessionname> and it's unique; name is string of normal letters such as up to 32 letters, which can be changed and overlap with other channel names, so if they are searched, multiple channels can appear with their additional data to be chosen from. Main bot keeps moderation in these channels, and less strict but capable moderation in private threads, in extreme cases able to comment them to moderator or in main thread, but only if the moderator bot has such proper reasoning. Yet, while in main channels moderators change the subject so only the code name is finally by which users choose the topic, for example "laegna_topics_only" would be moderated for laegna topics only, but multiple users can open the same channel - in later versions, bot would summarize their descriptions into one description for multi-scoped users.
-    - This is encouraged to rather have coffee talk and small argumentations about Laegna, SpiReason, SpiBody or anything on web or in your thoughts in Laegna Ecosystem and especially, CC40-compatible, GNU-compatible, or other invariant open source licence. I think I also enable setting licence for users and messages, by which they can make their content as "propriate", being warned that it's publicly available if it is, or that we are not exact safety for their private ideas and their circulation over non-secure channels and possibly open networks; otherwise they have Laegna's own Licence available first, and other public licences - if it's possible the list would be similar to GitHub's selection, but with difference that each licence is chosen for science-compatible version. This might show lock or open source sign, or for example pirate sign if you want "no licence at all", altough this might not mean much under laws - your copyright is protected, and your patent is kind of free after you publish it anywhere, because you have some safety minimum and others might be able to implement it based on public documents. Something along the lines goes to warnings: to pirates, that some laws still hold ("Pirate" simply means *others* can take their documents and use them commercially or scientifically based on gut feelings rather than laws; to Proprietary it's sure that even the Pirates cannot take it; and for Open Source, the general interest is basin for the licence and people generally do their court things on their own, based on local laws, licence and their own troubles I can not even estimate; this was CoPilot suggested compatible Open Source licence, preferrably CC because it has short labels.
-  - User can Click on SpiReason or Laegna, or Laegna Cosmos.
-    - In each case the messages will be rearranged so that the checked ones are last;
-      - in later versions this is a fractal upwards, which ends with links to archives, first in days or weeks, then months, then years which open the sublist of months. I develop algorithm plans for the AI.
-    - Laegna Cosmos takes it all together - SpiReason, Laegna, SpiBody, but not LaegnaAI.
-  - User can enable or disable robot chat - robots answer freely in each channel, and robot content in this channel is then visible.
-    - Robot managers messages, such as OpenAI or free Hugging Face bot I would like to find with nice Open Source package - but we might involve more bot back-ups later, showing it working on different levels of law, applicability, interest etc.
-    - Also, Measure Bots will be visible, which measure it all statistically and share their ratings in 6 bits.
-      - Measure bots are embodyments of statistical tools, which can mark things as interesting / boring, trusted / suspected, verified / malicious - hard criteria of more serious bots could be enforced, while soft criteria can be disabled but by default: user has marked bot as "trusted" and "verified" if not "interesting" as well, while bad labels are disabled or turned off for the standard bot as it's legally and by it's common interest some of the safest automated standard systems available and cannot be questioned within this implementation tools. Bot could still be marked "boring" if it's advertising boring things, in which case it can only enforce a few for given time amount, or has to compress several to one to be highlighted at bottom of conversation - this could be extremely annoying so user could mark it as "read" after each 10 minutes of so, which is *slightly less annoying*.
-
-Later, I plan to implement rating system which is based on user's own ratings, and takes ratings from interesting, trusted or verified others if not conflicting theirs, also from those who have no negative labels but only if heavily resembling theirs; finally avoiding taking suggestions and warnings from users which are marked "boring", and more seriously from those marked "suspected" (this can always appear as visible label with message or user); if user is marked "malicious" by negated users, there is warning and this can be commented with "Yes" or "No"; if user is marked malicious by power users, it appears in spam and if it is so by administrators - they must be safe it disappears; moderator bot is an administrator but not using those rights unless the case seems serious, and because it's coffee talk page it's triggered easily - you have to find another quiet and human-moderated page if you want to discuss very complex topics which need advocance; if OpenAI or Hugging Face moderation bots have user feedback or aftertalk, this will be relayed, but mostly it will be standard interface and censorship level marked "safe", altough not much beyond; which might be annoying for some topics in such chat, where messages could randomly disappear, users get banned; if it can ban initially using time criterion, I enable this - well this is up to particular tools and their standards, which each reason themselves as full legal and entertainment qualities, where the coffee chat is not much more.
-
-- [CoPilot on this post](https://github.com/tambetvali/SpiReasonWebsiteConnector/blob/main/user/copilot-MANIFEST.md)
-
-- [CoPilot more over Web-Based Coffee Houses](https://github.com/tambetvali/SpiReasonWebsiteConnector/blob/main/user/meandcopilot-MCP.md)
-
----
-
-*Well on AI image that "built with Laegna and SpiReason is rather the case about it's later calculators and other components which allow to do laegna math - it's built by AbacusAI with it's 2000 credits, and now continued by Claude to remove the essential bugs and make it work*.
-
-**Coffee talk at the website now seems to work:**
-
-*Found additional bias: altough messages appear as one is logged in, they won't be visible for other users or after refresh. Need to check actual db connectivity and whether they also get sent.*
-
-*I guess that it's because "only selected messages" is on, but there is no AI to choose any messages. It must be possible to switch it off, and make sure initial view with selected messages always contains messages from all users lately, with most significant last, but one can open main view. Because the statistics still shows all my 7 messages.*
-
-![ChatRoom](Gfx/ChatRoom.png)
-
----
-
-![Coffee Talk](Gfx/CoffeeTalk.jpeg)
-
-<br>
-
----
-
-# LaegnaAI-MCP
-
-This is [fourth part](https://laegna-ai-extended-s-f03n.bolt.host/) in my [AI trilogy](https://spireason.neocities.org/Programming/chatdoc), where you get if you click "contribute" at spireason's main site, then AI 1 to 3, after each AI title, opens the same trilogy page; if you want to see it with four books included, thus click "AI 4", because I did not break the original trilogy cycle which contains, also, a certain harmony. Four appears differently in [Laegna AI Hooks and Bones](https://github.com/tambetvali/LaegnaAIHooksAndBones), which has Inference as fourth part as it's guidebook for basic setup.
-
-It provides three tools:
-- [Graphical Interface](https://laegna-ai-extended-s-f03n.bolt.host/) to creation of small MCP in code
-  - [It's alternative](https://toolsmith-testbench.lovable.app/) is an alternative form without extensive advertisement of the series at left panel and it's content.
-- This is [Full Studio](https://ironwright.genvibe.app/), but you can only create a more advanced plugin initial structure; this works like a basic sceleton of MCP project which introduces you, your internet platform through public locators-uris, finally you could add more relations to your content and some examples are given.
-  - For example in long term, you would provide direct access to your websites parts in way that AI can natively access them, and understand what to expect and what to look for, like a human on your website.
-  - This was my intention as an example that you cannot save and you cannot make users. You can still look at it's initial, short task and give to AI - this particular AI actually asked whether I want user accounts, but I made the part which I could make reliable in terms that you generate initial directory structure, imports and basic data, as well as some experimental connectivity with your website (it has basically only ran in unit tests for some).
-
-*https://github.com/tambetvali/SpiReasonWebsiteConnector - this is the alpha version, altough I made it appear on the website. It does not let you chat and it does not have Hugging Face connector and bot, but it's chat worked before I added login, and now it's probably getting up in a few Claude sessions. For me it's more comfortable to work - Claude should be directly able to access the code repository like the initial bot, and it has complete documentation.*
-
-***Initially I am only interested in website chat and there will be many broken components like street fixing for long time, where anybody could commit ..when AI commits to code, redeployment runs automatically and it appears on spireason's main site as well as separate website; it also runs two mcp servers automatically, but I havent tested them against mcp clients. I run this in relaxed time.***
-
-# Laegna-SpiReason coffee talk at it's main site
-
-**Coffee talk at the website now seems to work:**
-- ***I could log in.***
-- ***I could post example messages.***
-- *Claude could not commit but I gave it's patch and commets back to original author, AbacusAI Bot, which used 60 of last 80 credits of original 2000; exceptionally, it's free credits served well to lead me to **first public iteration**.*
-
-Old: *I made configuration options for those who want to clone the code and turn it to something else; or some other Laegna-SpiReason branch which just forked my github repos. This is possible by licence CC40 for scientific use. And mor my own later experimentation, for example mongodb database might offer more free space than those permanent objects directly in free web server. Telepahty or flow experience proof is whether I am exactly in 2000 free credits of AbacusAI mostly offline Bot.*
-
-Old: *Claude is going to fix it, but it gets new credits after each a few hours. It's yet the most uptimed free AI for such tasks: currently, login works again, Google Passport service needs phone number to set up so I removed the connectors and replaced with e-mail check with resend, a quite random e-mail service which uses it's own domain endings. Well it asks for some code and sets up your password; now there are a few bugs left from AbacusAI, which had 2000 credits, and Anthropic Claude (Sonnet) will fix it up.*
-
-Update:
-- The cbox chat failed, it deleted my chatroom several times when I logged off; and so I am trying to program chat with AI.
-- https://spireasonwebsiteconnector.tambetvali.workers.dev/ - this is the public site
-- https://github.com/tambetvali/SpiReasonWebsiteConnector/ - the source code
-- https://spireason.neocities.org/chat/ - full-screen at spireason
-- https://spireason.neocities.org/ - if you scroll past the first title after console, and the icons, you reach it.
-- currently beta let's see in a few days I think it works well.
-- it will be a small lobby rooms; for real connections between users they have to organize those elsewhere, while here ones can see the others.
-
-https://spireason.neocities.org/ - scroll down after the first title and navigation buttons; there is simplistic chat available now. It's not a full communication center, but a way to remove the lonelyness of users, and everyday visitors slowly get aquintained, seen each others "hellos" and door-openings.
-
-Chat can be found as you scroll down, and I show it here for you to recognize you can enter your name and message(s), or read others, and altough it's not a full chat platform it's enough to get introduced or exchange a sentence of your politeness, as in coffee or library:
-
-![Laegna-SpiReason Chat](https://github.com/tambetvali/tambetvali/blob/main/Gfx/LaegnaSpiReasonChat.png)
 
 ---
 
